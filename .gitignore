@@ -1,0 +1,27 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Databases
+vidhya_prarambh.db
+*.sqlite3
+
+# Frontend dependencies and builds
+vidhya-prarambh-frontend/node_modules/
+vidhya-prarambh-frontend/dist/
+vidhya-prarambh-frontend/.env
+
+# OS Files
+.DS_Store
+Thumbs.db

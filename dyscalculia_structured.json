@@ -1,0 +1,169 @@
+{
+    "condition": "Dyscalculia",
+    "symptoms": [
+        {
+            "category": "Number Recognition Difficulty",
+            "description": "Difficulty with mental maths, trouble understanding mathematical concepts, difficulty with sequencing and organising information"
+        },
+        {
+            "category": "Difficulty Understanding Quantities",
+            "description": "Difficulties with reasoning about quantities and with a sense of what numbers represent"
+        },
+        {
+            "category": "Counting Problems",
+            "description": "Making counting errors"
+        },
+        {
+            "category": "Arithmetic Calculation Difficulty",
+            "description": "Struggling with basic arithmetic"
+        },
+        {
+            "category": "Difficulty Memorizing Math Facts",
+            "description": "Difficulty with memorizing and retrieving numerical facts"
+        },
+        {
+            "category": "Difficulty Understanding Math Symbols",
+            "description": "Trouble understanding mathematical concepts"
+        },
+        {
+            "category": "Trouble Comparing Numbers",
+            "description": "Difficulty with understanding how numbers relate to each other or number sense"
+        },
+        {
+            "category": "Difficulty Estimating Quantities",
+            "description": "Difficulty with reasoning about quantities"
+        },
+        {
+            "category": "Difficulty Following Math Procedures",
+            "description": "Difficulty with sequencing and organising information"
+        },
+        {
+            "category": "Slow Math Problem Solving",
+            "description": "Difficulty with working memory and visual spatial skills"
+        },
+        {
+            "category": "Difficulty Understanding Place Value",
+            "description": "Difficulty with understanding mathematical concepts"
+        },
+        {
+            "category": "Difficulty with Time and Money Concepts",
+            "description": "Challenges with time and money management"
+        },
+        {
+            "category": "Number Recognition Difficulty",
+            "description": "Can't remember her phone number"
+        },
+        {
+            "category": "Difficulty Memorizing Math Facts",
+            "description": "Has trouble remembering specific information like addresses and zip codes"
+        },
+        {
+            "category": "Arithmetic Calculation Difficulty",
+            "description": "Takes them longer to do math calculations"
+        },
+        {
+            "category": "Difficulty Understanding Quantities",
+            "description": "Loses track when trying to count"
+        },
+        {
+            "category": "Difficulty Estimating Quantities",
+            "description": "Has trouble calculating how much tip to give or how to split a bill"
+        },
+        {
+            "category": "Difficulty Understanding Math Symbols",
+            "description": "Has trouble with math in general, including fractions and proportions"
+        },
+        {
+            "category": "Trouble Comparing Numbers",
+            "description": "Has trouble keeping track of how many points you have versus how many points somebody else has"
+        },
+        {
+            "category": "Difficulty Following Math Procedures",
+            "description": "Takes them longer to learn how to do math"
+        },
+        {
+            "category": "Slow Math Problem Solving",
+            "description": "It takes them longer to do math calculations"
+        },
+        {
+            "category": "Difficulty Understanding Place Value",
+            "description": "Has trouble with larger chunks of numbers"
+        },
+        {
+            "category": "Difficulty with Time and Money Concepts",
+            "description": "Has trouble telling time, managing time, and understanding how to use money"
+        },
+        {
+            "category": "Difficulty Understanding Quantities",
+            "description": "Experiences anxiety and frustration when doing math"
+        },
+        {
+            "category": "Difficulty Understanding Quantities",
+            "description": "Gets upset and tense when doing math worksheets"
+        },
+        {
+            "category": "Difficulty Understanding Quantities",
+            "description": "Seems scared thinking about quizzes or tests"
+        },
+        {
+            "category": "Difficulty Understanding Quantities",
+            "description": "Experiences humiliation when confronted with math problems"
+        },
+        {
+            "category": "Difficulty Memorizing Math Facts",
+            "description": "Avoids math due to anxiety and frustration"
+        },
+        {
+            "category": "Difficulty Following Math Procedures",
+            "description": "Needs help and support to complete math problems"
+        },
+        {
+            "category": "Difficulty Following Math Procedures",
+            "description": "Requires praise and benefits for applying themselves and working hard through challenges"
+        },
+        {
+            "category": "Slow Math Problem Solving",
+            "description": "Takes breaks and pauses when feeling frustrated or upset"
+        },
+        {
+            "category": "Difficulty Understanding Place Value",
+            "description": "Needs to understand that math is a process for checking and learning from mistakes"
+        },
+        {
+            "category": "Difficulty with Time and Money Concepts",
+            "description": "Requires rewards and reinforcement for completing math work"
+        },
+        {
+            "category": "Number Recognition Difficulty",
+            "description": "Inability to subitize, see without counting, even very small quantities"
+        },
+        {
+            "category": "Difficulty Understanding Quantities",
+            "description": "Inability to estimate whether a numerical answer is reasonable"
+        },
+        {
+            "category": "Counting Problems",
+            "description": "Inability to count backwards reliably"
+        },
+        {
+            "category": "Arithmetic Calculation Difficulty",
+            "description": "Slow processing speeds when engaged in math's activities"
+        },
+        {
+            "category": "Difficulty Memorizing Math Facts",
+            "description": "Weakness in both short-term and long-term memory"
+        },
+        {
+            "category": "Difficulty Understanding Math Symbols",
+            "description": "None"
+        },
+        {
+            "category": "Difficulty Following Math Procedures",
+            "description": "Trouble with sequencing"
+        },
+        {
+            "category": "Difficulty with Time and Money Concepts",
+            "description": "Problem with all aspects of money, a market delay in learning to read a clock to tell the time, an inability to manage time in daily life"
+        }
+    ]
+}

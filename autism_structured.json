@@ -1,0 +1,169 @@
+{
+    "condition": "Autism Spectrum Disorder",
+    "symptoms": [
+        {
+            "category": "Social Communication Difficulty",
+            "description": "Makes little or inconsistent eye contact, does not respond or is slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, unusual tone of voice, facial expressions or movements and gestures that don't match what they're actually saying or what's being said."
+        },
+        {
+            "category": "Limited Eye Contact",
+            "description": "Makes little or inconsistent eye contact"
+        },
+        {
+            "category": "Difficulty Understanding Emotions",
+            "description": "May not be able to sort of predict or understand other people's actions, may not be able to understand another person's point of view"
+        },
+        {
+            "category": "Difficulty with Social Interaction",
+            "description": "May not respond or be slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, may display facial expressions or movements and gestures that don't match what they're actually saying or what's being said"
+        },
+        {
+            "category": "Delayed Speech Development",
+            "description": "Not mentioned"
+        },
+        {
+            "category": "Repetitive Behaviors",
+            "description": "Repeating certain behaviors or having unusual behavior such as repeating words or phrases, having a lasting intense interest in specific topics such as numbers or other specific details"
+        },
+        {
+            "category": "Preference for Routine",
+            "description": "May become upset by a change in their schedule"
+        },
+        {
+            "category": "Sensitivity to Sensory Stimuli",
+            "description": "May be more sensitive or less sensitive than other people to sensory inputs such as light and sound"
+        },
+        {
+            "category": "Restricted Interests",
+            "description": "Having a lasting intense interest in specific topics such as numbers or other specific details, overly focused interests such as with moving objects or different things"
+        },
+        {
+            "category": "Difficulty with Imaginative Play",
+            "description": "May have difficulties adjusting behaviors to social situations, difficulties sharing an imaginative play"
+        },
+        {
+            "category": "Social Communication Difficulty",
+            "description": "Having poor eye contact and a lack of facial expression, failing to or being slow to respond to someone, calling their names, resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions, having an unusual tone of voice that may sound sing-song or robot-like, difficulty expressing emotions or feelings and may be unaware of other's feelings"
+        },
+        {
+            "category": "Limited Eye Contact",
+            "description": "Having poor eye contact"
+        },
+        {
+            "category": "Difficulty Understanding Emotions",
+            "description": "Difficulty expressing emotions or feelings and may be unaware of other's feelings"
+        },
+        {
+            "category": "Difficulty with Social Interaction",
+            "description": "Resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, failing to or being slow to respond to someone, calling their names, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions"
+        },
+        {
+            "category": "Delayed Speech Development",
+            "description": "Having difficulty with verbal communication, including problems using and understanding language"
+        },
+        {
+            "category": "Difficulty Understanding Nonverbal Cues",
+            "description": "Having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions"
+        },
+        {
+            "category": "Repetitive Behaviors",
+            "description": "Performs repetitive movements such as rocking, spinning, or hand-flapping, performs activities that can cause self-harm such as head banging"
+        },
+        {
+            "category": "Preference for Routine",
+            "description": "Develops specific routine or rituals and becomes disturbed at the slightest change"
+        },
+        {
+            "category": "Sensitivity to Sensory Stimuli",
+            "description": "Being more or less sensitive than others to sensory input, such as light, noise"
+        },
+        {
+            "category": "Difficulty with Changes in Routine",
+            "description": "Becomes disturbed at the slightest change"
+        },
+        {
+            "category": "Restricted Interests",
+            "description": "Having an over-interest or fixating on an object or an activity"
+        },
+        {
+            "category": "Difficulty with Imaginative Play",
+            "description": "Seems to prefer playing alone, retreating into his or her own world"
+        },
+        {
+            "category": "Social Communication Difficulty",
+            "description": "Delayed nodding or shaking of the head, lack of vocalisation or babbling, delayed language, non-verbal communication, early language development with adult-like speech, fewer facial expressions, not pointing at objects of interest, instead touching or guiding the care givers' hand to it."
+        },
+        {
+            "category": "Limited Eye Contact",
+            "description": "Not playing games like peekaboo, not playing with other children"
+        },
+        {
+            "category": "Difficulty Understanding Emotions",
+            "description": "Frustration making their feelings known, often with emotional outbursts"
+        },
+        {
+            "category": "Difficulty with Social Interaction",
+            "description": "Difficulty forming friendships, initiating or sustaining social relationships"
+        },
+        {
+            "category": "Delayed Speech Development",
+            "description": "Delayed language, lack of vocalisation or babbling"
+        },
+        {
+            "category": "Difficulty Understanding Nonverbal Cues",
+            "description": "Not pointing at objects of interest, instead touching or guiding the care givers' hand to it"
+        },
+        {
+            "category": "Repetitive Behaviors",
+            "description": "Flapping, repetitive movements, becoming distressed beyond expected with a change in environment, extreme under or overreaction to sensory inputs"
+        },
+        {
+            "category": "Preference for Routine",
+            "description": "Inflexible adherence to routines, insistence on sameness"
+        },
+        {
+            "category": "Sensitivity to Sensory Stimuli",
+            "description": "Extreme under or overreaction to sensory inputs"
+        },
+        {
+            "category": "Difficulty with Changes in Routine",
+            "description": "Becoming distressed beyond expected with a change in environment"
+        },
+        {
+            "category": "Restricted Interests",
+            "description": "Restricted, fixated interests with abnormal intensity of focus"
+        },
+        {
+            "category": "Social Communication Difficulty",
+            "description": "Mimic eye contact, tone of voice, facial expressions, and other conversational norms to fit in, but struggle with maintaining long-term friendships and conflicts."
+        },
+        {
+            "category": "Difficulty Understanding Emotions",
+            "description": "Internalize difficult emotions by turning inwards to an unhealthy degree, reinterpreting situations to blame oneself, and punishing oneself with self-harm."
+        },
+        {
+            "category": "Difficulty with Social Interaction",
+            "description": "Struggle to maintain long-term friendships, feel like imposters, and are often targeted by others for their differences."
+        },
+        {
+            "category": "Difficulty Understanding Nonverbal Cues",
+            "description": "Mimic personalities of others to fit in, but struggle to adjust behavior to match different situations."
+        },
+        {
+            "category": "Delayed Speech Development",
+            "description": "None mentioned"
+        },
+        {
+            "category": "Repetitive Behaviors",
+            "description": "Hyper-focus on special interests, such as animals, dolls, celebrities, literature, and fictional characters, and engage in intense and detailed exploration of these interests."
+        },
+        {
+            "category": "Restricted Interests",
+            "description": "Have very intense interests in mainstream topics, such as animals, dolls, celebrities, literature, and fictional characters."
+        },
+        {
+            "category": "Limited Eye Contact",
+            "description": "Mimic eye contact to fit in, but struggle with maintaining long-term friendships and conflicts."
+        }
+    ]
+}

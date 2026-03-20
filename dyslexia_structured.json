@@ -1,0 +1,185 @@
+{
+    "condition": "Dyslexia",
+    "symptoms": [
+        {
+            "category": "Reading Difficulty",
+            "description": "People with dyslexia experience a laborious pace every time they read."
+        },
+        {
+            "category": "Slow Reading Speed",
+            "description": "Time spent decoding makes it hard to keep up with peers and gain sufficient comprehension."
+        },
+        {
+            "category": "Letter Confusion",
+            "description": "Seeing letters and words backwards, like seeing B as D and vice versa, or they might think people with dyslexia see saw as was."
+        },
+        {
+            "category": "Word Recognition Difficulty",
+            "description": "Given a word in isolation like fantastic, students with dyslexia need to break the word into parts to read it."
+        },
+        {
+            "category": "Phonological Processing",
+            "description": "People affected by dyslexia have trouble manipulating language, for example, removing the C from the word cat."
+        },
+        {
+            "category": "Decoding Difficulty",
+            "description": "Students with dyslexia need to break the word into parts to read it, and time spent decoding makes it hard to keep up with peers and gain sufficient comprehension."
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "Spelling words phonetically like STIK for stick and F-R-E-N-S for friends is also common."
+        },
+        {
+            "category": "Difficulty Learning Sight Words",
+            "description": "Not mentioned directly, but implied as part of the decoding difficulty."
+        },
+        {
+            "category": "Difficulty Following Written Instructions",
+            "description": "Not mentioned directly, but implied as part of the reading comprehension issues."
+        },
+        {
+            "category": "Trouble Rhyming Words",
+            "description": "Not mentioned directly, but implied as part of the phonological processing difficulty."
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Difficulty reading below the expected level for age"
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Difficulty copying from a book or a board"
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Difficulty reading aloud"
+        },
+        {
+            "category": "Slow Reading Speed",
+            "description": "Spending a long time to complete reading or writing related tasks"
+        },
+        {
+            "category": "Letter Confusion",
+            "description": "Inability to distinguish between different word sounds"
+        },
+        {
+            "category": "Letter Confusion",
+            "description": "Reversing sounds in words"
+        },
+        {
+            "category": "Letter Confusion",
+            "description": "Confusing words that sound alike"
+        },
+        {
+            "category": "Word Recognition Difficulty",
+            "description": "Difficulty identifying speech sounds and learning how they relate to letters and words"
+        },
+        {
+            "category": "Word Recognition Difficulty",
+            "description": "Difficulty pronouncing unfamiliar words"
+        },
+        {
+            "category": "Word Recognition Difficulty",
+            "description": "Difficulty finding the actual words to express thoughts"
+        },
+        {
+            "category": "Decoding Difficulty",
+            "description": "Difficulty spelling"
+        },
+        {
+            "category": "Decoding Difficulty",
+            "description": "Difficulty with accurate and fluent word recognition"
+        },
+        {
+            "category": "Reading Comprehension Issues",
+            "description": "Difficulty summarizing stories"
+        },
+        {
+            "category": "Reading Comprehension Issues",
+            "description": "Difficulty memorizing"
+        },
+        {
+            "category": "Difficulty Learning Sight Words",
+            "description": "Difficulty learning new words slowly"
+        },
+        {
+            "category": "Difficulty Following Written Instructions",
+            "description": "Difficulty remembering or understanding what he or she hears"
+        },
+        {
+            "category": "Trouble Rhyming Words",
+            "description": "Difficulty finding rhyming challenging"
+        },
+        {
+            "category": "Poor Vocabulary Development",
+            "description": "Difficulty expressing thoughts"
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Difficulty learning to tie shoes, which may signify a weakness in spatial skills or fine motor skills."
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Difficulty learning the alphabet, which is dependent on auditory cognitive skills such as auditory closure, auditory discrimination, and auditory memory."
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Difficulty with other fine motor skills, such as coloring, buttoning their shirts, or using zippers."
+        },
+        {
+            "category": "Slow Reading Speed",
+            "description": "Difficulty with phonological dyslexia, which may cause challenges discriminating between different sounds, auditory closure, or auditory memory."
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "Difficulty writing their name, which may signify challenges in fine motor skills or in phonetic difficulties."
+        },
+        {
+            "category": "Reading Comprehension Issues",
+            "description": "Difficulty with visual spatial skills, which are at the core of all learning, and may cause trouble forming a bigger mental picture in a holistic way."
+        },
+        {
+            "category": "Trouble Rhyming Words",
+            "description": "Difficulty rhyming, which is a very developmental skill for auditory skills."
+        },
+        {
+            "category": "Poor Vocabulary Development",
+            "description": "A child with dyslexia may have a smaller vocabulary than is expected for their age, or they may regularly confuse words."
+        },
+        {
+            "category": "Speech Difficulties",
+            "description": "Speech difficulties may be a sign of phonological dyslexia, especially if they mispronounce words a lot."
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Difficulty learning and remembering the names of the alphabet letters and also usually the sounds of the alphabet letters too."
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Mispronouncing common words that they hear pretty frequently, even after you've taught them how to say these words correctly."
+        },
+        {
+            "category": "Reading Difficulty",
+            "description": "Guessing at words instead of sounding them out, even after instruction in phonics."
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "Difficulty spelling words, even with good phonics instruction and practice."
+        },
+        {
+            "category": "Reading Comprehension Issues",
+            "description": "Misreading simple, short words that they see often in books, even after learning them."
+        },
+        {
+            "category": "Phonological Processing",
+            "description": "Confusing words that sound alike, such as tornado and volcano."
+        },
+        {
+            "category": "Difficulty Learning Sight Words",
+            "description": "Difficulty remembering dates, names of things, numbers, such as phone numbers."
+        },
+        {
+            "category": "Reading Comprehension Issues",
+            "description": "Trouble remembering the meaning of words, including confusing words that sound alike."
+        }
+    ]
+}

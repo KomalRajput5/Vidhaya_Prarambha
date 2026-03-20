@@ -1,0 +1,241 @@
+{
+    "condition": "Dysgraphia",
+    "symptoms": [
+        {
+            "category": "Handwriting Difficulty",
+            "description": "sloppy handwriting"
+        },
+        {
+            "category": "Handwriting Difficulty",
+            "description": "poor handwriting"
+        },
+        {
+            "category": "Handwriting Difficulty",
+            "description": "handwriting not improved or improved very little over time"
+        },
+        {
+            "category": "Poor Letter Formation",
+            "description": "vary the letter size"
+        },
+        {
+            "category": "Spacing Problems",
+            "description": "lack of space and consistency, but tween letters or words"
+        },
+        {
+            "category": "Slow Writing Speed",
+            "description": "writing causes child's hand to hurt or get tired"
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "regularly misspell common words"
+        },
+        {
+            "category": "Grammar and Sentence Construction Difficulty",
+            "description": "difficulty with grammar when writing, but not when speaking"
+        },
+        {
+            "category": "Grammar and Sentence Construction Difficulty",
+            "description": "difficulty formulating sentences when writing"
+        },
+        {
+            "category": "Grammar and Sentence Construction Difficulty",
+            "description": "difficulty putting their thoughts together when doing writing projects"
+        },
+        {
+            "category": "Organizing Written Thoughts",
+            "description": "difficulty getting thoughts down on paper"
+        },
+        {
+            "category": "Fine Motor Skill Difficulty",
+            "description": "difficulty holding pencils, pens, or markers or holds them awkwardly"
+        },
+        {
+            "category": "Fine Motor Skill Difficulty",
+            "description": "difficulty picking up small objects"
+        },
+        {
+            "category": "Difficulty Copying Text",
+            "description": "difficulty copying text"
+        },
+        {
+            "category": "Difficulty Copying Text",
+            "description": "difficulty coloring well in coloring books"
+        },
+        {
+            "category": "Difficulty Copying Text",
+            "description": "difficulty cutting food, doing puzzles or manipulating small objects with their hands"
+        },
+        {
+            "category": "Handwriting Difficulty",
+            "description": "Students may have trouble coming up with writing ideas."
+        },
+        {
+            "category": "Poor Letter Formation",
+            "description": "Pencils and pen grips are used to improve handwriting, which gives more control to the writer."
+        },
+        {
+            "category": "Spacing Problems",
+            "description": "Writing organizers will help these students connect one idea to another."
+        },
+        {
+            "category": "Slow Writing Speed",
+            "description": "Larger writing assignments may be too much for them to handle."
+        },
+        {
+            "category": "Writing Fatigue",
+            "description": "Pencils and pen grips also helps reduce hand fatigue."
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "Teachers should try not to penalize them for spelling mistakes,"
+        },
+        {
+            "category": "Grammar and Sentence Construction Difficulty",
+            "description": "Void giving essay type responses as questions to content exam."
+        },
+        {
+            "category": "Difficulty Copying Text",
+            "description": "If you are having dysgraphia students copying notes in the classroom, give them additional time to get the notes copied."
+        },
+        {
+            "category": "Illegible Handwriting",
+            "description": "Teachers should try and find some time, which may be difficult to sit and prove read over the product with the students."
+        },
+        {
+            "category": "Handwriting Difficulty",
+            "description": "Difficulty writing"
+        },
+        {
+            "category": "Poor Letter Formation",
+            "description": "Irregular letter sizes and shapes"
+        },
+        {
+            "category": "Spacing Problems",
+            "description": "Inconsistent spacing"
+        },
+        {
+            "category": "Slow Writing Speed",
+            "description": "Slow labor writing"
+        },
+        {
+            "category": "Writing Fatigue",
+            "description": "None"
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "Poor spelling"
+        },
+        {
+            "category": "Fine Motor Skill Difficulty",
+            "description": "Difficulty gripping a pencil"
+        },
+        {
+            "category": "Illegible Handwriting",
+            "description": "Mix of upper and lower case letters"
+        },
+        {
+            "category": "Handwriting Difficulty",
+            "description": "Poor penmanship, illegible handwriting"
+        },
+        {
+            "category": "Poor Letter Formation",
+            "description": "Difficulty writing letters, letters reversed or upside down"
+        },
+        {
+            "category": "Spacing Problems",
+            "description": "Difficulty with spacing between words or lines"
+        },
+        {
+            "category": "Slow Writing Speed",
+            "description": "Difficulty writing quickly or efficiently"
+        },
+        {
+            "category": "Writing Fatigue",
+            "description": "Exhaustion or frustration with writing tasks"
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "Phonetic spelling, difficulty with irregular words"
+        },
+        {
+            "category": "Grammar and Sentence Construction Difficulty",
+            "description": "Difficulty with organizing thoughts and writing coherent sentences"
+        },
+        {
+            "category": "Organizing Written Thoughts",
+            "description": "Difficulty with sequencing and organizing ideas"
+        },
+        {
+            "category": "Fine Motor Skill Difficulty",
+            "description": "Difficulty with fine motor skills, such as cutting and pasting"
+        },
+        {
+            "category": "Difficulty Holding Writing Tools",
+            "description": "Difficulty holding pencils or pens"
+        },
+        {
+            "category": "Difficulty Copying Text",
+            "description": "Difficulty copying text or writing from dictation"
+        },
+        {
+            "category": "Illegible Handwriting",
+            "description": "Handwriting that is difficult to read"
+        },
+        {
+            "category": "Gross Motor Skill Difficulty",
+            "description": "Difficulty with gross motor skills, such as crawling or walking"
+        },
+        {
+            "category": "Sensory Processing Issues",
+            "description": "Difficulty with sensory processing, such as tactile or auditory sensitivities"
+        },
+        {
+            "category": "Waxing and Waning Symptoms",
+            "description": "Symptoms that come and go, such as handwriting difficulties or behavioral issues"
+        },
+        {
+            "category": "Handwriting Difficulty",
+            "description": "Difficulty with letter forms as they're drawing things, as they're writing their letters and numbers"
+        },
+        {
+            "category": "Poor Letter Formation",
+            "description": "Letter forms are often compromised"
+        },
+        {
+            "category": "Spacing Problems",
+            "description": "Difficulty spacing, difficulty organizing themselves to keep their letters and numbers in an organized formatting"
+        },
+        {
+            "category": "Slow Writing Speed",
+            "description": "They're going to work more slowly by virtue of all of these visual, spatial, motor skill and language processing issues"
+        },
+        {
+            "category": "Writing Fatigue",
+            "description": "They're going to fatigue, they're going to get tired, they're not going to be able to finish tasks"
+        },
+        {
+            "category": "Spelling Difficulty",
+            "description": "Individuals with dysgraphia often complain that they just don't know what to write, you don't know where to start the writing process"
+        },
+        {
+            "category": "Organizing Written Thoughts",
+            "description": "Difficulty organizing themselves to keep their letters and numbers in an organized formatting"
+        },
+        {
+            "category": "Fine Motor Skill Difficulty",
+            "description": "Individuals with dysgraphia will often have difficulties with their grip, they'll often have difficulties holding on to a pencil"
+        },
+        {
+            "category": "Difficulty Holding Writing Tools",
+            "description": "They'll grab it in the wrong place, it will be uncomfortable on the page"
+        },
+        {
+            "category": "Difficulty Copying Text",
+            "description": "Try to minimize the amount of copying that they have to do at any given time because of the fatigue"
+        },
+        {
+            "category": "Illegible Handwriting",
+            "description": "Some of the visuals with dysgraphia because their writing is so disorganized and they have so many inaccuracies, they can't even read back what they've written"
+        }
+    ]
+}

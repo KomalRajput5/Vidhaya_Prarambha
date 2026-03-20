@@ -1,0 +1,859 @@
+text,label,categories
+running around a classroom,ADHD,Hyperactivity
+running around a classroom in school activities,ADHD,Hyperactivity
+child running around a classroom,ADHD,Hyperactivity
+often daydreaming or is easily distracted,ADHD,Inattention
+often daydreaming or is easily distracted in school activities,ADHD,Inattention
+child often daydreaming or is easily distracted,ADHD,Inattention
+is bored quickly,ADHD,Inattention
+is bored quickly in school activities,ADHD,Inattention
+child is bored quickly,ADHD,Inattention
+does not pay close attention or is careless,ADHD,Inattention
+does not pay close attention or is careless in school activities,ADHD,Inattention
+child does not pay close attention or is careless,ADHD,Inattention
+forgets routine chores,ADHD,Inattention
+forgets routine chores in school activities,ADHD,Inattention
+child forgets routine chores,ADHD,Inattention
+avoids tasks that require focus,ADHD,Inattention
+avoids tasks that require focus in school activities,ADHD,Inattention
+child avoids tasks that require focus,ADHD,Inattention
+trouble committing to an activity for an extended period of time,ADHD,Inattention
+trouble committing to an activity for an extended period of time in school activities,ADHD,Inattention
+child trouble committing to an activity for an extended period of time,ADHD,Inattention
+not being attention when spoken to,ADHD,Inattention
+not being attention when spoken to in school activities,ADHD,Inattention
+child not being attention when spoken to,ADHD,Inattention
+difficulty controlling their focus,ADHD,Impulsivity
+difficulty controlling their focus in school activities,ADHD,Impulsivity
+child difficulty controlling their focus,ADHD,Impulsivity
+Hyper focused on something,ADHD,Hyperactivity
+Hyper focused on something in school activities,ADHD,Hyperactivity
+child Hyper focused on something,ADHD,Hyperactivity
+Interrupting conversations,ADHD,Hyperactivity
+Interrupting conversations in school activities,ADHD,Hyperactivity
+child Interrupting conversations,ADHD,Hyperactivity
+Engaging in risky behaviors,ADHD,Hyperactivity
+Engaging in risky behaviors in school activities,ADHD,Hyperactivity
+child Engaging in risky behaviors,ADHD,Hyperactivity
+Spending large amounts of money,ADHD,Hyperactivity
+Spending large amounts of money in school activities,ADHD,Hyperactivity
+child Spending large amounts of money,ADHD,Hyperactivity
+Short attention span,ADHD,Inattention
+Short attention span in school activities,ADHD,Inattention
+child Short attention span,ADHD,Inattention
+Leaving things unfinished,ADHD,Inattention
+Leaving things unfinished in school activities,ADHD,Inattention
+child Leaving things unfinished,ADHD,Inattention
+Inability to get organized,ADHD,Inattention
+Inability to get organized in school activities,ADHD,Inattention
+child Inability to get organized,ADHD,Inattention
+Poor impulse control,ADHD,Impulsivity
+Poor impulse control in school activities,ADHD,Impulsivity
+child Poor impulse control,ADHD,Impulsivity
+Acting without any foresight,ADHD,Impulsivity
+Acting without any foresight in school activities,ADHD,Impulsivity
+child Acting without any foresight,ADHD,Impulsivity
+Maxing out your card on something you know you don't need,ADHD,Impulsivity
+Maxing out your card on something you know you don't need in school activities,ADHD,Impulsivity
+child Maxing out your card on something you know you don't need,ADHD,Impulsivity
+Running a red light,ADHD,Impulsivity
+Running a red light in school activities,ADHD,Impulsivity
+child Running a red light,ADHD,Impulsivity
+"Inability to focus on a task, finding it hard to pay attention to others or overlooking details",ADHD,Hyperactivity
+"Inability to focus on a task, finding it hard to pay attention to others or overlooking details in school activities",ADHD,Hyperactivity
+"child Inability to focus on a task, finding it hard to pay attention to others or overlooking details",ADHD,Hyperactivity
+"Hyperfocus, becoming so engrossed in a task that they forget about everything else going on around them",ADHD,Hyperactivity
+"Hyperfocus, becoming so engrossed in a task that they forget about everything else going on around them in school activities",ADHD,Hyperactivity
+"child Hyperfocus, becoming so engrossed in a task that they forget about everything else going on around them",ADHD,Hyperactivity
+Rushing through tasks,ADHD,Hyperactivity
+Rushing through tasks in school activities,ADHD,Hyperactivity
+child Rushing through tasks,ADHD,Hyperactivity
+Inability to focus on a task,ADHD,Inattention
+Inability to focus on a task in school activities,ADHD,Inattention
+child Inability to focus on a task,ADHD,Inattention
+Finding it hard to pay attention to others or overlooking details,ADHD,Inattention
+Finding it hard to pay attention to others or overlooking details in school activities,ADHD,Inattention
+child Finding it hard to pay attention to others or overlooking details,ADHD,Inattention
+Speaking out of turn,ADHD,Impulsivity
+Speaking out of turn in school activities,ADHD,Impulsivity
+child Speaking out of turn,ADHD,Impulsivity
+Getting into socially inappropriate situations,ADHD,Impulsivity
+Getting into socially inappropriate situations in school activities,ADHD,Impulsivity
+child Getting into socially inappropriate situations,ADHD,Impulsivity
+Interrupting others during conversations,ADHD,Impulsivity
+Interrupting others during conversations in school activities,ADHD,Impulsivity
+child Interrupting others during conversations,ADHD,Impulsivity
+Acting without much or any consideration of the possible consequences,ADHD,Impulsivity
+Acting without much or any consideration of the possible consequences in school activities,ADHD,Impulsivity
+child Acting without much or any consideration of the possible consequences,ADHD,Impulsivity
+Trouble establishing order in life,ADHD,Organization
+Trouble establishing order in life in school activities,ADHD,Organization
+child Trouble establishing order in life,ADHD,Organization
+Difficulty keeping everything in the right place,ADHD,Organization
+Difficulty keeping everything in the right place in school activities,ADHD,Organization
+child Difficulty keeping everything in the right place,ADHD,Organization
+Trouble keeping track of tasks,ADHD,Organization
+Trouble keeping track of tasks in school activities,ADHD,Organization
+child Trouble keeping track of tasks,ADHD,Organization
+Trouble prioritizing tasks in a logical manner,ADHD,Organization
+Trouble prioritizing tasks in a logical manner in school activities,ADHD,Organization
+child Trouble prioritizing tasks in a logical manner,ADHD,Organization
+Mood swings or irritability,ADHD,Mood
+Mood swings or irritability in school activities,ADHD,Mood
+child Mood swings or irritability,ADHD,Mood
+Lack of motivation to go about tasks,ADHD,Motivation
+Lack of motivation to go about tasks in school activities,ADHD,Motivation
+child Lack of motivation to go about tasks,ADHD,Motivation
+Feeling unmotivated to finish tasks,ADHD,Motivation
+Feeling unmotivated to finish tasks in school activities,ADHD,Motivation
+child Feeling unmotivated to finish tasks,ADHD,Motivation
+"fidgeting, unable to sit, leaving their seat, running and climbing excessively or inappropriately, talking incessantly, interrupting constantly",ADHD,Hyperactivity
+"fidgeting, unable to sit, leaving their seat, running and climbing excessively or inappropriately, talking incessantly, interrupting constantly in school activities",ADHD,Hyperactivity
+"child fidgeting, unable to sit, leaving their seat, running and climbing excessively or inappropriately, talking incessantly, interrupting constantly",ADHD,Hyperactivity
+"losing things, difficulty following instructions, making careless mistakes, not listening even when spoken to, short attention span",ADHD,Inattention
+"losing things, difficulty following instructions, making careless mistakes, not listening even when spoken to, short attention span in school activities",ADHD,Inattention
+"child losing things, difficulty following instructions, making careless mistakes, not listening even when spoken to, short attention span",ADHD,Inattention
+"disruptive behavior at school and at home, causing problems in relationships with adults and other children",ADHD,Impulsivity
+"disruptive behavior at school and at home, causing problems in relationships with adults and other children in school activities",ADHD,Impulsivity
+"child disruptive behavior at school and at home, causing problems in relationships with adults and other children",ADHD,Impulsivity
+bouncing off the walls energy,ADHD,Hyperactivity
+bouncing off the walls energy in school activities,ADHD,Hyperactivity
+child bouncing off the walls energy,ADHD,Hyperactivity
+fidget constantly in meetings,ADHD,Hyperactivity
+fidget constantly in meetings in school activities,ADHD,Hyperactivity
+child fidget constantly in meetings,ADHD,Hyperactivity
+making impulsive decisions like quitting a job without a backup plan,ADHD,Hyperactivity
+making impulsive decisions like quitting a job without a backup plan in school activities,ADHD,Hyperactivity
+child making impulsive decisions like quitting a job without a backup plan,ADHD,Hyperactivity
+engaging in risky behaviors like speeding,ADHD,Hyperactivity
+engaging in risky behaviors like speeding in school activities,ADHD,Hyperactivity
+child engaging in risky behaviors like speeding,ADHD,Hyperactivity
+"difficulty focusing, especially on boring tasks",ADHD,Inattention
+"difficulty focusing, especially on boring tasks in school activities",ADHD,Inattention
+"child difficulty focusing, especially on boring tasks",ADHD,Inattention
+disorganization,ADHD,Inattention
+disorganization in school activities,ADHD,Inattention
+child disorganization,ADHD,Inattention
+constantly losing things,ADHD,Inattention
+constantly losing things in school activities,ADHD,Inattention
+child constantly losing things,ADHD,Inattention
+struggling with time management,ADHD,Inattention
+struggling with time management in school activities,ADHD,Inattention
+child struggling with time management,ADHD,Inattention
+feeling overwhelmed by daily tasks,ADHD,Inattention
+feeling overwhelmed by daily tasks in school activities,ADHD,Inattention
+child feeling overwhelmed by daily tasks,ADHD,Inattention
+procrastination,ADHD,Inattention
+procrastination in school activities,ADHD,Inattention
+child procrastination,ADHD,Inattention
+blurting out answers,ADHD,Impulsivity
+blurting out answers in school activities,ADHD,Impulsivity
+child blurting out answers,ADHD,Impulsivity
+making rash decisions,ADHD,Impulsivity
+making rash decisions in school activities,ADHD,Impulsivity
+child making rash decisions,ADHD,Impulsivity
+difficulty following rules,ADHD,Impulsivity
+difficulty following rules in school activities,ADHD,Impulsivity
+child difficulty following rules,ADHD,Impulsivity
+"disruptive behavior, getting into trouble",ADHD,Impulsivity
+"disruptive behavior, getting into trouble in school activities",ADHD,Impulsivity
+"child disruptive behavior, getting into trouble",ADHD,Impulsivity
+constantly misplace important items,ADHD,Impulsivity
+constantly misplace important items in school activities,ADHD,Impulsivity
+child constantly misplace important items,ADHD,Impulsivity
+leading to chronic lateness,ADHD,Impulsivity
+leading to chronic lateness in school activities,ADHD,Impulsivity
+child leading to chronic lateness,ADHD,Impulsivity
+feeling overwhelmed by daily responsibilities,ADHD,Impulsivity
+feeling overwhelmed by daily responsibilities in school activities,ADHD,Impulsivity
+child feeling overwhelmed by daily responsibilities,ADHD,Impulsivity
+having a history of underachievement,ADHD,Impulsivity
+having a history of underachievement in school activities,ADHD,Impulsivity
+child having a history of underachievement,ADHD,Impulsivity
+frequent job changes,ADHD,Impulsivity
+frequent job changes in school activities,ADHD,Impulsivity
+child frequent job changes,ADHD,Impulsivity
+"emotional sensitivity, intense emotions",ADHD,Impulsivity
+"emotional sensitivity, intense emotions in school activities",ADHD,Impulsivity
+"child emotional sensitivity, intense emotions",ADHD,Impulsivity
+difficulty regulating modes,ADHD,Impulsivity
+difficulty regulating modes in school activities,ADHD,Impulsivity
+child difficulty regulating modes,ADHD,Impulsivity
+People with dyslexia experience a laborious pace every time they read.,Dyslexia,Reading Difficulty
+People with dyslexia experience a laborious pace every time they read. in school activities,Dyslexia,Reading Difficulty
+child People with dyslexia experience a laborious pace every time they read.,Dyslexia,Reading Difficulty
+Time spent decoding makes it hard to keep up with peers and gain sufficient comprehension.,Dyslexia,Slow Reading Speed
+Time spent decoding makes it hard to keep up with peers and gain sufficient comprehension. in school activities,Dyslexia,Slow Reading Speed
+child Time spent decoding makes it hard to keep up with peers and gain sufficient comprehension.,Dyslexia,Slow Reading Speed
+"Seeing letters and words backwards, like seeing B as D and vice versa, or they might think people with dyslexia see saw as was.",Dyslexia,Letter Confusion
+"Seeing letters and words backwards, like seeing B as D and vice versa, or they might think people with dyslexia see saw as was. in school activities",Dyslexia,Letter Confusion
+"child Seeing letters and words backwards, like seeing B as D and vice versa, or they might think people with dyslexia see saw as was.",Dyslexia,Letter Confusion
+"Given a word in isolation like fantastic, students with dyslexia need to break the word into parts to read it.",Dyslexia,Word Recognition Difficulty
+"Given a word in isolation like fantastic, students with dyslexia need to break the word into parts to read it. in school activities",Dyslexia,Word Recognition Difficulty
+"child Given a word in isolation like fantastic, students with dyslexia need to break the word into parts to read it.",Dyslexia,Word Recognition Difficulty
+"People affected by dyslexia have trouble manipulating language, for example, removing the C from the word cat.",Dyslexia,Phonological Processing
+"People affected by dyslexia have trouble manipulating language, for example, removing the C from the word cat. in school activities",Dyslexia,Phonological Processing
+"child People affected by dyslexia have trouble manipulating language, for example, removing the C from the word cat.",Dyslexia,Phonological Processing
+"Students with dyslexia need to break the word into parts to read it, and time spent decoding makes it hard to keep up with peers and gain sufficient comprehension.",Dyslexia,Decoding Difficulty
+"Students with dyslexia need to break the word into parts to read it, and time spent decoding makes it hard to keep up with peers and gain sufficient comprehension. in school activities",Dyslexia,Decoding Difficulty
+"child Students with dyslexia need to break the word into parts to read it, and time spent decoding makes it hard to keep up with peers and gain sufficient comprehension.",Dyslexia,Decoding Difficulty
+Spelling words phonetically like STIK for stick and F-R-E-N-S for friends is also common.,Dyslexia,Spelling Difficulty
+Spelling words phonetically like STIK for stick and F-R-E-N-S for friends is also common. in school activities,Dyslexia,Spelling Difficulty
+child Spelling words phonetically like STIK for stick and F-R-E-N-S for friends is also common.,Dyslexia,Spelling Difficulty
+"Not mentioned directly, but implied as part of the decoding difficulty.",Dyslexia,Difficulty Learning Sight Words
+"Not mentioned directly, but implied as part of the decoding difficulty. in school activities",Dyslexia,Difficulty Learning Sight Words
+"child Not mentioned directly, but implied as part of the decoding difficulty.",Dyslexia,Difficulty Learning Sight Words
+"Not mentioned directly, but implied as part of the reading comprehension issues.",Dyslexia,Difficulty Following Written Instructions
+"Not mentioned directly, but implied as part of the reading comprehension issues. in school activities",Dyslexia,Difficulty Following Written Instructions
+"child Not mentioned directly, but implied as part of the reading comprehension issues.",Dyslexia,Difficulty Following Written Instructions
+"Not mentioned directly, but implied as part of the phonological processing difficulty.",Dyslexia,Trouble Rhyming Words
+"Not mentioned directly, but implied as part of the phonological processing difficulty. in school activities",Dyslexia,Trouble Rhyming Words
+"child Not mentioned directly, but implied as part of the phonological processing difficulty.",Dyslexia,Trouble Rhyming Words
+Difficulty reading below the expected level for age,Dyslexia,Reading Difficulty
+Difficulty reading below the expected level for age in school activities,Dyslexia,Reading Difficulty
+child Difficulty reading below the expected level for age,Dyslexia,Reading Difficulty
+Difficulty copying from a book or a board,Dyslexia,Reading Difficulty
+Difficulty copying from a book or a board in school activities,Dyslexia,Reading Difficulty
+child Difficulty copying from a book or a board,Dyslexia,Reading Difficulty
+Difficulty reading aloud,Dyslexia,Reading Difficulty
+Difficulty reading aloud in school activities,Dyslexia,Reading Difficulty
+child Difficulty reading aloud,Dyslexia,Reading Difficulty
+Spending a long time to complete reading or writing related tasks,Dyslexia,Slow Reading Speed
+Spending a long time to complete reading or writing related tasks in school activities,Dyslexia,Slow Reading Speed
+child Spending a long time to complete reading or writing related tasks,Dyslexia,Slow Reading Speed
+Inability to distinguish between different word sounds,Dyslexia,Letter Confusion
+Inability to distinguish between different word sounds in school activities,Dyslexia,Letter Confusion
+child Inability to distinguish between different word sounds,Dyslexia,Letter Confusion
+Reversing sounds in words,Dyslexia,Letter Confusion
+Reversing sounds in words in school activities,Dyslexia,Letter Confusion
+child Reversing sounds in words,Dyslexia,Letter Confusion
+Confusing words that sound alike,Dyslexia,Letter Confusion
+Confusing words that sound alike in school activities,Dyslexia,Letter Confusion
+child Confusing words that sound alike,Dyslexia,Letter Confusion
+Difficulty identifying speech sounds and learning how they relate to letters and words,Dyslexia,Word Recognition Difficulty
+Difficulty identifying speech sounds and learning how they relate to letters and words in school activities,Dyslexia,Word Recognition Difficulty
+child Difficulty identifying speech sounds and learning how they relate to letters and words,Dyslexia,Word Recognition Difficulty
+Difficulty pronouncing unfamiliar words,Dyslexia,Word Recognition Difficulty
+Difficulty pronouncing unfamiliar words in school activities,Dyslexia,Word Recognition Difficulty
+child Difficulty pronouncing unfamiliar words,Dyslexia,Word Recognition Difficulty
+Difficulty finding the actual words to express thoughts,Dyslexia,Word Recognition Difficulty
+Difficulty finding the actual words to express thoughts in school activities,Dyslexia,Word Recognition Difficulty
+child Difficulty finding the actual words to express thoughts,Dyslexia,Word Recognition Difficulty
+Difficulty spelling,Dyslexia,Decoding Difficulty
+Difficulty spelling in school activities,Dyslexia,Decoding Difficulty
+child Difficulty spelling,Dyslexia,Decoding Difficulty
+Difficulty with accurate and fluent word recognition,Dyslexia,Decoding Difficulty
+Difficulty with accurate and fluent word recognition in school activities,Dyslexia,Decoding Difficulty
+child Difficulty with accurate and fluent word recognition,Dyslexia,Decoding Difficulty
+Difficulty summarizing stories,Dyslexia,Reading Comprehension Issues
+Difficulty summarizing stories in school activities,Dyslexia,Reading Comprehension Issues
+child Difficulty summarizing stories,Dyslexia,Reading Comprehension Issues
+Difficulty memorizing,Dyslexia,Reading Comprehension Issues
+Difficulty memorizing in school activities,Dyslexia,Reading Comprehension Issues
+child Difficulty memorizing,Dyslexia,Reading Comprehension Issues
+Difficulty learning new words slowly,Dyslexia,Difficulty Learning Sight Words
+Difficulty learning new words slowly in school activities,Dyslexia,Difficulty Learning Sight Words
+child Difficulty learning new words slowly,Dyslexia,Difficulty Learning Sight Words
+Difficulty remembering or understanding what he or she hears,Dyslexia,Difficulty Following Written Instructions
+Difficulty remembering or understanding what he or she hears in school activities,Dyslexia,Difficulty Following Written Instructions
+child Difficulty remembering or understanding what he or she hears,Dyslexia,Difficulty Following Written Instructions
+Difficulty finding rhyming challenging,Dyslexia,Trouble Rhyming Words
+Difficulty finding rhyming challenging in school activities,Dyslexia,Trouble Rhyming Words
+child Difficulty finding rhyming challenging,Dyslexia,Trouble Rhyming Words
+Difficulty expressing thoughts,Dyslexia,Poor Vocabulary Development
+Difficulty expressing thoughts in school activities,Dyslexia,Poor Vocabulary Development
+child Difficulty expressing thoughts,Dyslexia,Poor Vocabulary Development
+"Difficulty learning to tie shoes, which may signify a weakness in spatial skills or fine motor skills.",Dyslexia,Reading Difficulty
+"Difficulty learning to tie shoes, which may signify a weakness in spatial skills or fine motor skills. in school activities",Dyslexia,Reading Difficulty
+"child Difficulty learning to tie shoes, which may signify a weakness in spatial skills or fine motor skills.",Dyslexia,Reading Difficulty
+"Difficulty learning the alphabet, which is dependent on auditory cognitive skills such as auditory closure, auditory discrimination, and auditory memory.",Dyslexia,Reading Difficulty
+"Difficulty learning the alphabet, which is dependent on auditory cognitive skills such as auditory closure, auditory discrimination, and auditory memory. in school activities",Dyslexia,Reading Difficulty
+"child Difficulty learning the alphabet, which is dependent on auditory cognitive skills such as auditory closure, auditory discrimination, and auditory memory.",Dyslexia,Reading Difficulty
+"Difficulty with other fine motor skills, such as coloring, buttoning their shirts, or using zippers.",Dyslexia,Reading Difficulty
+"Difficulty with other fine motor skills, such as coloring, buttoning their shirts, or using zippers. in school activities",Dyslexia,Reading Difficulty
+"child Difficulty with other fine motor skills, such as coloring, buttoning their shirts, or using zippers.",Dyslexia,Reading Difficulty
+"Difficulty with phonological dyslexia, which may cause challenges discriminating between different sounds, auditory closure, or auditory memory.",Dyslexia,Slow Reading Speed
+"Difficulty with phonological dyslexia, which may cause challenges discriminating between different sounds, auditory closure, or auditory memory. in school activities",Dyslexia,Slow Reading Speed
+"child Difficulty with phonological dyslexia, which may cause challenges discriminating between different sounds, auditory closure, or auditory memory.",Dyslexia,Slow Reading Speed
+"Difficulty writing their name, which may signify challenges in fine motor skills or in phonetic difficulties.",Dyslexia,Spelling Difficulty
+"Difficulty writing their name, which may signify challenges in fine motor skills or in phonetic difficulties. in school activities",Dyslexia,Spelling Difficulty
+"child Difficulty writing their name, which may signify challenges in fine motor skills or in phonetic difficulties.",Dyslexia,Spelling Difficulty
+"Difficulty with visual spatial skills, which are at the core of all learning, and may cause trouble forming a bigger mental picture in a holistic way.",Dyslexia,Reading Comprehension Issues
+"Difficulty with visual spatial skills, which are at the core of all learning, and may cause trouble forming a bigger mental picture in a holistic way. in school activities",Dyslexia,Reading Comprehension Issues
+"child Difficulty with visual spatial skills, which are at the core of all learning, and may cause trouble forming a bigger mental picture in a holistic way.",Dyslexia,Reading Comprehension Issues
+"Difficulty rhyming, which is a very developmental skill for auditory skills.",Dyslexia,Trouble Rhyming Words
+"Difficulty rhyming, which is a very developmental skill for auditory skills. in school activities",Dyslexia,Trouble Rhyming Words
+"child Difficulty rhyming, which is a very developmental skill for auditory skills.",Dyslexia,Trouble Rhyming Words
+"A child with dyslexia may have a smaller vocabulary than is expected for their age, or they may regularly confuse words.",Dyslexia,Poor Vocabulary Development
+"A child with dyslexia may have a smaller vocabulary than is expected for their age, or they may regularly confuse words. in school activities",Dyslexia,Poor Vocabulary Development
+"child A child with dyslexia may have a smaller vocabulary than is expected for their age, or they may regularly confuse words.",Dyslexia,Poor Vocabulary Development
+"Speech difficulties may be a sign of phonological dyslexia, especially if they mispronounce words a lot.",Dyslexia,Speech Difficulties
+"Speech difficulties may be a sign of phonological dyslexia, especially if they mispronounce words a lot. in school activities",Dyslexia,Speech Difficulties
+"child Speech difficulties may be a sign of phonological dyslexia, especially if they mispronounce words a lot.",Dyslexia,Speech Difficulties
+Difficulty learning and remembering the names of the alphabet letters and also usually the sounds of the alphabet letters too.,Dyslexia,Reading Difficulty
+Difficulty learning and remembering the names of the alphabet letters and also usually the sounds of the alphabet letters too. in school activities,Dyslexia,Reading Difficulty
+child Difficulty learning and remembering the names of the alphabet letters and also usually the sounds of the alphabet letters too.,Dyslexia,Reading Difficulty
+"Mispronouncing common words that they hear pretty frequently, even after you've taught them how to say these words correctly.",Dyslexia,Reading Difficulty
+"Mispronouncing common words that they hear pretty frequently, even after you've taught them how to say these words correctly. in school activities",Dyslexia,Reading Difficulty
+"child Mispronouncing common words that they hear pretty frequently, even after you've taught them how to say these words correctly.",Dyslexia,Reading Difficulty
+"Guessing at words instead of sounding them out, even after instruction in phonics.",Dyslexia,Reading Difficulty
+"Guessing at words instead of sounding them out, even after instruction in phonics. in school activities",Dyslexia,Reading Difficulty
+"child Guessing at words instead of sounding them out, even after instruction in phonics.",Dyslexia,Reading Difficulty
+"Difficulty spelling words, even with good phonics instruction and practice.",Dyslexia,Spelling Difficulty
+"Difficulty spelling words, even with good phonics instruction and practice. in school activities",Dyslexia,Spelling Difficulty
+"child Difficulty spelling words, even with good phonics instruction and practice.",Dyslexia,Spelling Difficulty
+"Misreading simple, short words that they see often in books, even after learning them.",Dyslexia,Reading Comprehension Issues
+"Misreading simple, short words that they see often in books, even after learning them. in school activities",Dyslexia,Reading Comprehension Issues
+"child Misreading simple, short words that they see often in books, even after learning them.",Dyslexia,Reading Comprehension Issues
+"Confusing words that sound alike, such as tornado and volcano.",Dyslexia,Phonological Processing
+"Confusing words that sound alike, such as tornado and volcano. in school activities",Dyslexia,Phonological Processing
+"child Confusing words that sound alike, such as tornado and volcano.",Dyslexia,Phonological Processing
+"Difficulty remembering dates, names of things, numbers, such as phone numbers.",Dyslexia,Difficulty Learning Sight Words
+"Difficulty remembering dates, names of things, numbers, such as phone numbers. in school activities",Dyslexia,Difficulty Learning Sight Words
+"child Difficulty remembering dates, names of things, numbers, such as phone numbers.",Dyslexia,Difficulty Learning Sight Words
+"Trouble remembering the meaning of words, including confusing words that sound alike.",Dyslexia,Reading Comprehension Issues
+"Trouble remembering the meaning of words, including confusing words that sound alike. in school activities",Dyslexia,Reading Comprehension Issues
+"child Trouble remembering the meaning of words, including confusing words that sound alike.",Dyslexia,Reading Comprehension Issues
+"Difficulty with mental maths, trouble understanding mathematical concepts, difficulty with sequencing and organising information",Dyscalculia,Number Recognition Difficulty
+"Difficulty with mental maths, trouble understanding mathematical concepts, difficulty with sequencing and organising information in school activities",Dyscalculia,Number Recognition Difficulty
+"child Difficulty with mental maths, trouble understanding mathematical concepts, difficulty with sequencing and organising information",Dyscalculia,Number Recognition Difficulty
+Difficulties with reasoning about quantities and with a sense of what numbers represent,Dyscalculia,Difficulty Understanding Quantities
+Difficulties with reasoning about quantities and with a sense of what numbers represent in school activities,Dyscalculia,Difficulty Understanding Quantities
+child Difficulties with reasoning about quantities and with a sense of what numbers represent,Dyscalculia,Difficulty Understanding Quantities
+Making counting errors,Dyscalculia,Counting Problems
+Making counting errors in school activities,Dyscalculia,Counting Problems
+child Making counting errors,Dyscalculia,Counting Problems
+Struggling with basic arithmetic,Dyscalculia,Arithmetic Calculation Difficulty
+Struggling with basic arithmetic in school activities,Dyscalculia,Arithmetic Calculation Difficulty
+child Struggling with basic arithmetic,Dyscalculia,Arithmetic Calculation Difficulty
+Difficulty with memorizing and retrieving numerical facts,Dyscalculia,Difficulty Memorizing Math Facts
+Difficulty with memorizing and retrieving numerical facts in school activities,Dyscalculia,Difficulty Memorizing Math Facts
+child Difficulty with memorizing and retrieving numerical facts,Dyscalculia,Difficulty Memorizing Math Facts
+Trouble understanding mathematical concepts,Dyscalculia,Difficulty Understanding Math Symbols
+Trouble understanding mathematical concepts in school activities,Dyscalculia,Difficulty Understanding Math Symbols
+child Trouble understanding mathematical concepts,Dyscalculia,Difficulty Understanding Math Symbols
+Difficulty with understanding how numbers relate to each other or number sense,Dyscalculia,Trouble Comparing Numbers
+Difficulty with understanding how numbers relate to each other or number sense in school activities,Dyscalculia,Trouble Comparing Numbers
+child Difficulty with understanding how numbers relate to each other or number sense,Dyscalculia,Trouble Comparing Numbers
+Difficulty with reasoning about quantities,Dyscalculia,Difficulty Estimating Quantities
+Difficulty with reasoning about quantities in school activities,Dyscalculia,Difficulty Estimating Quantities
+child Difficulty with reasoning about quantities,Dyscalculia,Difficulty Estimating Quantities
+Difficulty with sequencing and organising information,Dyscalculia,Difficulty Following Math Procedures
+Difficulty with sequencing and organising information in school activities,Dyscalculia,Difficulty Following Math Procedures
+child Difficulty with sequencing and organising information,Dyscalculia,Difficulty Following Math Procedures
+Difficulty with working memory and visual spatial skills,Dyscalculia,Slow Math Problem Solving
+Difficulty with working memory and visual spatial skills in school activities,Dyscalculia,Slow Math Problem Solving
+child Difficulty with working memory and visual spatial skills,Dyscalculia,Slow Math Problem Solving
+Difficulty with understanding mathematical concepts,Dyscalculia,Difficulty Understanding Place Value
+Difficulty with understanding mathematical concepts in school activities,Dyscalculia,Difficulty Understanding Place Value
+child Difficulty with understanding mathematical concepts,Dyscalculia,Difficulty Understanding Place Value
+Challenges with time and money management,Dyscalculia,Difficulty with Time and Money Concepts
+Challenges with time and money management in school activities,Dyscalculia,Difficulty with Time and Money Concepts
+child Challenges with time and money management,Dyscalculia,Difficulty with Time and Money Concepts
+Can't remember her phone number,Dyscalculia,Number Recognition Difficulty
+Can't remember her phone number in school activities,Dyscalculia,Number Recognition Difficulty
+child Can't remember her phone number,Dyscalculia,Number Recognition Difficulty
+Has trouble remembering specific information like addresses and zip codes,Dyscalculia,Difficulty Memorizing Math Facts
+Has trouble remembering specific information like addresses and zip codes in school activities,Dyscalculia,Difficulty Memorizing Math Facts
+child Has trouble remembering specific information like addresses and zip codes,Dyscalculia,Difficulty Memorizing Math Facts
+Takes them longer to do math calculations,Dyscalculia,Arithmetic Calculation Difficulty
+Takes them longer to do math calculations in school activities,Dyscalculia,Arithmetic Calculation Difficulty
+child Takes them longer to do math calculations,Dyscalculia,Arithmetic Calculation Difficulty
+Loses track when trying to count,Dyscalculia,Difficulty Understanding Quantities
+Loses track when trying to count in school activities,Dyscalculia,Difficulty Understanding Quantities
+child Loses track when trying to count,Dyscalculia,Difficulty Understanding Quantities
+Has trouble calculating how much tip to give or how to split a bill,Dyscalculia,Difficulty Estimating Quantities
+Has trouble calculating how much tip to give or how to split a bill in school activities,Dyscalculia,Difficulty Estimating Quantities
+child Has trouble calculating how much tip to give or how to split a bill,Dyscalculia,Difficulty Estimating Quantities
+"Has trouble with math in general, including fractions and proportions",Dyscalculia,Difficulty Understanding Math Symbols
+"Has trouble with math in general, including fractions and proportions in school activities",Dyscalculia,Difficulty Understanding Math Symbols
+"child Has trouble with math in general, including fractions and proportions",Dyscalculia,Difficulty Understanding Math Symbols
+Has trouble keeping track of how many points you have versus how many points somebody else has,Dyscalculia,Trouble Comparing Numbers
+Has trouble keeping track of how many points you have versus how many points somebody else has in school activities,Dyscalculia,Trouble Comparing Numbers
+child Has trouble keeping track of how many points you have versus how many points somebody else has,Dyscalculia,Trouble Comparing Numbers
+Takes them longer to learn how to do math,Dyscalculia,Difficulty Following Math Procedures
+Takes them longer to learn how to do math in school activities,Dyscalculia,Difficulty Following Math Procedures
+child Takes them longer to learn how to do math,Dyscalculia,Difficulty Following Math Procedures
+It takes them longer to do math calculations,Dyscalculia,Slow Math Problem Solving
+It takes them longer to do math calculations in school activities,Dyscalculia,Slow Math Problem Solving
+child It takes them longer to do math calculations,Dyscalculia,Slow Math Problem Solving
+Has trouble with larger chunks of numbers,Dyscalculia,Difficulty Understanding Place Value
+Has trouble with larger chunks of numbers in school activities,Dyscalculia,Difficulty Understanding Place Value
+child Has trouble with larger chunks of numbers,Dyscalculia,Difficulty Understanding Place Value
+"Has trouble telling time, managing time, and understanding how to use money",Dyscalculia,Difficulty with Time and Money Concepts
+"Has trouble telling time, managing time, and understanding how to use money in school activities",Dyscalculia,Difficulty with Time and Money Concepts
+"child Has trouble telling time, managing time, and understanding how to use money",Dyscalculia,Difficulty with Time and Money Concepts
+Experiences anxiety and frustration when doing math,Dyscalculia,Difficulty Understanding Quantities
+Experiences anxiety and frustration when doing math in school activities,Dyscalculia,Difficulty Understanding Quantities
+child Experiences anxiety and frustration when doing math,Dyscalculia,Difficulty Understanding Quantities
+Gets upset and tense when doing math worksheets,Dyscalculia,Difficulty Understanding Quantities
+Gets upset and tense when doing math worksheets in school activities,Dyscalculia,Difficulty Understanding Quantities
+child Gets upset and tense when doing math worksheets,Dyscalculia,Difficulty Understanding Quantities
+Seems scared thinking about quizzes or tests,Dyscalculia,Difficulty Understanding Quantities
+Seems scared thinking about quizzes or tests in school activities,Dyscalculia,Difficulty Understanding Quantities
+child Seems scared thinking about quizzes or tests,Dyscalculia,Difficulty Understanding Quantities
+Experiences humiliation when confronted with math problems,Dyscalculia,Difficulty Understanding Quantities
+Experiences humiliation when confronted with math problems in school activities,Dyscalculia,Difficulty Understanding Quantities
+child Experiences humiliation when confronted with math problems,Dyscalculia,Difficulty Understanding Quantities
+Avoids math due to anxiety and frustration,Dyscalculia,Difficulty Memorizing Math Facts
+Avoids math due to anxiety and frustration in school activities,Dyscalculia,Difficulty Memorizing Math Facts
+child Avoids math due to anxiety and frustration,Dyscalculia,Difficulty Memorizing Math Facts
+Needs help and support to complete math problems,Dyscalculia,Difficulty Following Math Procedures
+Needs help and support to complete math problems in school activities,Dyscalculia,Difficulty Following Math Procedures
+child Needs help and support to complete math problems,Dyscalculia,Difficulty Following Math Procedures
+Requires praise and benefits for applying themselves and working hard through challenges,Dyscalculia,Difficulty Following Math Procedures
+Requires praise and benefits for applying themselves and working hard through challenges in school activities,Dyscalculia,Difficulty Following Math Procedures
+child Requires praise and benefits for applying themselves and working hard through challenges,Dyscalculia,Difficulty Following Math Procedures
+Takes breaks and pauses when feeling frustrated or upset,Dyscalculia,Slow Math Problem Solving
+Takes breaks and pauses when feeling frustrated or upset in school activities,Dyscalculia,Slow Math Problem Solving
+child Takes breaks and pauses when feeling frustrated or upset,Dyscalculia,Slow Math Problem Solving
+Needs to understand that math is a process for checking and learning from mistakes,Dyscalculia,Difficulty Understanding Place Value
+Needs to understand that math is a process for checking and learning from mistakes in school activities,Dyscalculia,Difficulty Understanding Place Value
+child Needs to understand that math is a process for checking and learning from mistakes,Dyscalculia,Difficulty Understanding Place Value
+Requires rewards and reinforcement for completing math work,Dyscalculia,Difficulty with Time and Money Concepts
+Requires rewards and reinforcement for completing math work in school activities,Dyscalculia,Difficulty with Time and Money Concepts
+child Requires rewards and reinforcement for completing math work,Dyscalculia,Difficulty with Time and Money Concepts
+"Inability to subitize, see without counting, even very small quantities",Dyscalculia,Number Recognition Difficulty
+"Inability to subitize, see without counting, even very small quantities in school activities",Dyscalculia,Number Recognition Difficulty
+"child Inability to subitize, see without counting, even very small quantities",Dyscalculia,Number Recognition Difficulty
+Inability to estimate whether a numerical answer is reasonable,Dyscalculia,Difficulty Understanding Quantities
+Inability to estimate whether a numerical answer is reasonable in school activities,Dyscalculia,Difficulty Understanding Quantities
+child Inability to estimate whether a numerical answer is reasonable,Dyscalculia,Difficulty Understanding Quantities
+Inability to count backwards reliably,Dyscalculia,Counting Problems
+Inability to count backwards reliably in school activities,Dyscalculia,Counting Problems
+child Inability to count backwards reliably,Dyscalculia,Counting Problems
+Slow processing speeds when engaged in math's activities,Dyscalculia,Arithmetic Calculation Difficulty
+Slow processing speeds when engaged in math's activities in school activities,Dyscalculia,Arithmetic Calculation Difficulty
+child Slow processing speeds when engaged in math's activities,Dyscalculia,Arithmetic Calculation Difficulty
+Weakness in both short-term and long-term memory,Dyscalculia,Difficulty Memorizing Math Facts
+Weakness in both short-term and long-term memory in school activities,Dyscalculia,Difficulty Memorizing Math Facts
+child Weakness in both short-term and long-term memory,Dyscalculia,Difficulty Memorizing Math Facts
+nan,Dyscalculia,Difficulty Understanding Math Symbols
+nan in school activities,Dyscalculia,Difficulty Understanding Math Symbols
+child nan,Dyscalculia,Difficulty Understanding Math Symbols
+Trouble with sequencing,Dyscalculia,Difficulty Following Math Procedures
+Trouble with sequencing in school activities,Dyscalculia,Difficulty Following Math Procedures
+child Trouble with sequencing,Dyscalculia,Difficulty Following Math Procedures
+"Problem with all aspects of money, a market delay in learning to read a clock to tell the time, an inability to manage time in daily life",Dyscalculia,Difficulty with Time and Money Concepts
+"Problem with all aspects of money, a market delay in learning to read a clock to tell the time, an inability to manage time in daily life in school activities",Dyscalculia,Difficulty with Time and Money Concepts
+"child Problem with all aspects of money, a market delay in learning to read a clock to tell the time, an inability to manage time in daily life",Dyscalculia,Difficulty with Time and Money Concepts
+sloppy handwriting,Dysgraphia,Handwriting Difficulty
+sloppy handwriting in school activities,Dysgraphia,Handwriting Difficulty
+child sloppy handwriting,Dysgraphia,Handwriting Difficulty
+poor handwriting,Dysgraphia,Handwriting Difficulty
+poor handwriting in school activities,Dysgraphia,Handwriting Difficulty
+child poor handwriting,Dysgraphia,Handwriting Difficulty
+handwriting not improved or improved very little over time,Dysgraphia,Handwriting Difficulty
+handwriting not improved or improved very little over time in school activities,Dysgraphia,Handwriting Difficulty
+child handwriting not improved or improved very little over time,Dysgraphia,Handwriting Difficulty
+vary the letter size,Dysgraphia,Poor Letter Formation
+vary the letter size in school activities,Dysgraphia,Poor Letter Formation
+child vary the letter size,Dysgraphia,Poor Letter Formation
+"lack of space and consistency, but tween letters or words",Dysgraphia,Spacing Problems
+"lack of space and consistency, but tween letters or words in school activities",Dysgraphia,Spacing Problems
+"child lack of space and consistency, but tween letters or words",Dysgraphia,Spacing Problems
+writing causes child's hand to hurt or get tired,Dysgraphia,Slow Writing Speed
+writing causes child's hand to hurt or get tired in school activities,Dysgraphia,Slow Writing Speed
+child writing causes child's hand to hurt or get tired,Dysgraphia,Slow Writing Speed
+regularly misspell common words,Dysgraphia,Spelling Difficulty
+regularly misspell common words in school activities,Dysgraphia,Spelling Difficulty
+child regularly misspell common words,Dysgraphia,Spelling Difficulty
+"difficulty with grammar when writing, but not when speaking",Dysgraphia,Grammar and Sentence Construction Difficulty
+"difficulty with grammar when writing, but not when speaking in school activities",Dysgraphia,Grammar and Sentence Construction Difficulty
+"child difficulty with grammar when writing, but not when speaking",Dysgraphia,Grammar and Sentence Construction Difficulty
+difficulty formulating sentences when writing,Dysgraphia,Grammar and Sentence Construction Difficulty
+difficulty formulating sentences when writing in school activities,Dysgraphia,Grammar and Sentence Construction Difficulty
+child difficulty formulating sentences when writing,Dysgraphia,Grammar and Sentence Construction Difficulty
+difficulty putting their thoughts together when doing writing projects,Dysgraphia,Grammar and Sentence Construction Difficulty
+difficulty putting their thoughts together when doing writing projects in school activities,Dysgraphia,Grammar and Sentence Construction Difficulty
+child difficulty putting their thoughts together when doing writing projects,Dysgraphia,Grammar and Sentence Construction Difficulty
+difficulty getting thoughts down on paper,Dysgraphia,Organizing Written Thoughts
+difficulty getting thoughts down on paper in school activities,Dysgraphia,Organizing Written Thoughts
+child difficulty getting thoughts down on paper,Dysgraphia,Organizing Written Thoughts
+"difficulty holding pencils, pens, or markers or holds them awkwardly",Dysgraphia,Fine Motor Skill Difficulty
+"difficulty holding pencils, pens, or markers or holds them awkwardly in school activities",Dysgraphia,Fine Motor Skill Difficulty
+"child difficulty holding pencils, pens, or markers or holds them awkwardly",Dysgraphia,Fine Motor Skill Difficulty
+difficulty picking up small objects,Dysgraphia,Fine Motor Skill Difficulty
+difficulty picking up small objects in school activities,Dysgraphia,Fine Motor Skill Difficulty
+child difficulty picking up small objects,Dysgraphia,Fine Motor Skill Difficulty
+difficulty copying text,Dysgraphia,Difficulty Copying Text
+difficulty copying text in school activities,Dysgraphia,Difficulty Copying Text
+child difficulty copying text,Dysgraphia,Difficulty Copying Text
+difficulty coloring well in coloring books,Dysgraphia,Difficulty Copying Text
+difficulty coloring well in coloring books in school activities,Dysgraphia,Difficulty Copying Text
+child difficulty coloring well in coloring books,Dysgraphia,Difficulty Copying Text
+"difficulty cutting food, doing puzzles or manipulating small objects with their hands",Dysgraphia,Difficulty Copying Text
+"difficulty cutting food, doing puzzles or manipulating small objects with their hands in school activities",Dysgraphia,Difficulty Copying Text
+"child difficulty cutting food, doing puzzles or manipulating small objects with their hands",Dysgraphia,Difficulty Copying Text
+Students may have trouble coming up with writing ideas.,Dysgraphia,Handwriting Difficulty
+Students may have trouble coming up with writing ideas. in school activities,Dysgraphia,Handwriting Difficulty
+child Students may have trouble coming up with writing ideas.,Dysgraphia,Handwriting Difficulty
+"Pencils and pen grips are used to improve handwriting, which gives more control to the writer.",Dysgraphia,Poor Letter Formation
+"Pencils and pen grips are used to improve handwriting, which gives more control to the writer. in school activities",Dysgraphia,Poor Letter Formation
+"child Pencils and pen grips are used to improve handwriting, which gives more control to the writer.",Dysgraphia,Poor Letter Formation
+Writing organizers will help these students connect one idea to another.,Dysgraphia,Spacing Problems
+Writing organizers will help these students connect one idea to another. in school activities,Dysgraphia,Spacing Problems
+child Writing organizers will help these students connect one idea to another.,Dysgraphia,Spacing Problems
+Larger writing assignments may be too much for them to handle.,Dysgraphia,Slow Writing Speed
+Larger writing assignments may be too much for them to handle. in school activities,Dysgraphia,Slow Writing Speed
+child Larger writing assignments may be too much for them to handle.,Dysgraphia,Slow Writing Speed
+Pencils and pen grips also helps reduce hand fatigue.,Dysgraphia,Writing Fatigue
+Pencils and pen grips also helps reduce hand fatigue. in school activities,Dysgraphia,Writing Fatigue
+child Pencils and pen grips also helps reduce hand fatigue.,Dysgraphia,Writing Fatigue
+"Teachers should try not to penalize them for spelling mistakes,",Dysgraphia,Spelling Difficulty
+"Teachers should try not to penalize them for spelling mistakes, in school activities",Dysgraphia,Spelling Difficulty
+"child Teachers should try not to penalize them for spelling mistakes,",Dysgraphia,Spelling Difficulty
+Void giving essay type responses as questions to content exam.,Dysgraphia,Grammar and Sentence Construction Difficulty
+Void giving essay type responses as questions to content exam. in school activities,Dysgraphia,Grammar and Sentence Construction Difficulty
+child Void giving essay type responses as questions to content exam.,Dysgraphia,Grammar and Sentence Construction Difficulty
+"If you are having dysgraphia students copying notes in the classroom, give them additional time to get the notes copied.",Dysgraphia,Difficulty Copying Text
+"If you are having dysgraphia students copying notes in the classroom, give them additional time to get the notes copied. in school activities",Dysgraphia,Difficulty Copying Text
+"child If you are having dysgraphia students copying notes in the classroom, give them additional time to get the notes copied.",Dysgraphia,Difficulty Copying Text
+"Teachers should try and find some time, which may be difficult to sit and prove read over the product with the students.",Dysgraphia,Illegible Handwriting
+"Teachers should try and find some time, which may be difficult to sit and prove read over the product with the students. in school activities",Dysgraphia,Illegible Handwriting
+"child Teachers should try and find some time, which may be difficult to sit and prove read over the product with the students.",Dysgraphia,Illegible Handwriting
+Difficulty writing,Dysgraphia,Handwriting Difficulty
+Difficulty writing in school activities,Dysgraphia,Handwriting Difficulty
+child Difficulty writing,Dysgraphia,Handwriting Difficulty
+Irregular letter sizes and shapes,Dysgraphia,Poor Letter Formation
+Irregular letter sizes and shapes in school activities,Dysgraphia,Poor Letter Formation
+child Irregular letter sizes and shapes,Dysgraphia,Poor Letter Formation
+Inconsistent spacing,Dysgraphia,Spacing Problems
+Inconsistent spacing in school activities,Dysgraphia,Spacing Problems
+child Inconsistent spacing,Dysgraphia,Spacing Problems
+Slow labor writing,Dysgraphia,Slow Writing Speed
+Slow labor writing in school activities,Dysgraphia,Slow Writing Speed
+child Slow labor writing,Dysgraphia,Slow Writing Speed
+nan,Dysgraphia,Writing Fatigue
+nan in school activities,Dysgraphia,Writing Fatigue
+child nan,Dysgraphia,Writing Fatigue
+Poor spelling,Dysgraphia,Spelling Difficulty
+Poor spelling in school activities,Dysgraphia,Spelling Difficulty
+child Poor spelling,Dysgraphia,Spelling Difficulty
+Difficulty gripping a pencil,Dysgraphia,Fine Motor Skill Difficulty
+Difficulty gripping a pencil in school activities,Dysgraphia,Fine Motor Skill Difficulty
+child Difficulty gripping a pencil,Dysgraphia,Fine Motor Skill Difficulty
+Mix of upper and lower case letters,Dysgraphia,Illegible Handwriting
+Mix of upper and lower case letters in school activities,Dysgraphia,Illegible Handwriting
+child Mix of upper and lower case letters,Dysgraphia,Illegible Handwriting
+"Poor penmanship, illegible handwriting",Dysgraphia,Handwriting Difficulty
+"Poor penmanship, illegible handwriting in school activities",Dysgraphia,Handwriting Difficulty
+"child Poor penmanship, illegible handwriting",Dysgraphia,Handwriting Difficulty
+"Difficulty writing letters, letters reversed or upside down",Dysgraphia,Poor Letter Formation
+"Difficulty writing letters, letters reversed or upside down in school activities",Dysgraphia,Poor Letter Formation
+"child Difficulty writing letters, letters reversed or upside down",Dysgraphia,Poor Letter Formation
+Difficulty with spacing between words or lines,Dysgraphia,Spacing Problems
+Difficulty with spacing between words or lines in school activities,Dysgraphia,Spacing Problems
+child Difficulty with spacing between words or lines,Dysgraphia,Spacing Problems
+Difficulty writing quickly or efficiently,Dysgraphia,Slow Writing Speed
+Difficulty writing quickly or efficiently in school activities,Dysgraphia,Slow Writing Speed
+child Difficulty writing quickly or efficiently,Dysgraphia,Slow Writing Speed
+Exhaustion or frustration with writing tasks,Dysgraphia,Writing Fatigue
+Exhaustion or frustration with writing tasks in school activities,Dysgraphia,Writing Fatigue
+child Exhaustion or frustration with writing tasks,Dysgraphia,Writing Fatigue
+"Phonetic spelling, difficulty with irregular words",Dysgraphia,Spelling Difficulty
+"Phonetic spelling, difficulty with irregular words in school activities",Dysgraphia,Spelling Difficulty
+"child Phonetic spelling, difficulty with irregular words",Dysgraphia,Spelling Difficulty
+Difficulty with organizing thoughts and writing coherent sentences,Dysgraphia,Grammar and Sentence Construction Difficulty
+Difficulty with organizing thoughts and writing coherent sentences in school activities,Dysgraphia,Grammar and Sentence Construction Difficulty
+child Difficulty with organizing thoughts and writing coherent sentences,Dysgraphia,Grammar and Sentence Construction Difficulty
+Difficulty with sequencing and organizing ideas,Dysgraphia,Organizing Written Thoughts
+Difficulty with sequencing and organizing ideas in school activities,Dysgraphia,Organizing Written Thoughts
+child Difficulty with sequencing and organizing ideas,Dysgraphia,Organizing Written Thoughts
+"Difficulty with fine motor skills, such as cutting and pasting",Dysgraphia,Fine Motor Skill Difficulty
+"Difficulty with fine motor skills, such as cutting and pasting in school activities",Dysgraphia,Fine Motor Skill Difficulty
+"child Difficulty with fine motor skills, such as cutting and pasting",Dysgraphia,Fine Motor Skill Difficulty
+Difficulty holding pencils or pens,Dysgraphia,Difficulty Holding Writing Tools
+Difficulty holding pencils or pens in school activities,Dysgraphia,Difficulty Holding Writing Tools
+child Difficulty holding pencils or pens,Dysgraphia,Difficulty Holding Writing Tools
+Difficulty copying text or writing from dictation,Dysgraphia,Difficulty Copying Text
+Difficulty copying text or writing from dictation in school activities,Dysgraphia,Difficulty Copying Text
+child Difficulty copying text or writing from dictation,Dysgraphia,Difficulty Copying Text
+Handwriting that is difficult to read,Dysgraphia,Illegible Handwriting
+Handwriting that is difficult to read in school activities,Dysgraphia,Illegible Handwriting
+child Handwriting that is difficult to read,Dysgraphia,Illegible Handwriting
+"Difficulty with gross motor skills, such as crawling or walking",Dysgraphia,Gross Motor Skill Difficulty
+"Difficulty with gross motor skills, such as crawling or walking in school activities",Dysgraphia,Gross Motor Skill Difficulty
+"child Difficulty with gross motor skills, such as crawling or walking",Dysgraphia,Gross Motor Skill Difficulty
+"Difficulty with sensory processing, such as tactile or auditory sensitivities",Dysgraphia,Sensory Processing Issues
+"Difficulty with sensory processing, such as tactile or auditory sensitivities in school activities",Dysgraphia,Sensory Processing Issues
+"child Difficulty with sensory processing, such as tactile or auditory sensitivities",Dysgraphia,Sensory Processing Issues
+"Symptoms that come and go, such as handwriting difficulties or behavioral issues",Dysgraphia,Waxing and Waning Symptoms
+"Symptoms that come and go, such as handwriting difficulties or behavioral issues in school activities",Dysgraphia,Waxing and Waning Symptoms
+"child Symptoms that come and go, such as handwriting difficulties or behavioral issues",Dysgraphia,Waxing and Waning Symptoms
+"Difficulty with letter forms as they're drawing things, as they're writing their letters and numbers",Dysgraphia,Handwriting Difficulty
+"Difficulty with letter forms as they're drawing things, as they're writing their letters and numbers in school activities",Dysgraphia,Handwriting Difficulty
+"child Difficulty with letter forms as they're drawing things, as they're writing their letters and numbers",Dysgraphia,Handwriting Difficulty
+Letter forms are often compromised,Dysgraphia,Poor Letter Formation
+Letter forms are often compromised in school activities,Dysgraphia,Poor Letter Formation
+child Letter forms are often compromised,Dysgraphia,Poor Letter Formation
+"Difficulty spacing, difficulty organizing themselves to keep their letters and numbers in an organized formatting",Dysgraphia,Spacing Problems
+"Difficulty spacing, difficulty organizing themselves to keep their letters and numbers in an organized formatting in school activities",Dysgraphia,Spacing Problems
+"child Difficulty spacing, difficulty organizing themselves to keep their letters and numbers in an organized formatting",Dysgraphia,Spacing Problems
+"They're going to work more slowly by virtue of all of these visual, spatial, motor skill and language processing issues",Dysgraphia,Slow Writing Speed
+"They're going to work more slowly by virtue of all of these visual, spatial, motor skill and language processing issues in school activities",Dysgraphia,Slow Writing Speed
+"child They're going to work more slowly by virtue of all of these visual, spatial, motor skill and language processing issues",Dysgraphia,Slow Writing Speed
+"They're going to fatigue, they're going to get tired, they're not going to be able to finish tasks",Dysgraphia,Writing Fatigue
+"They're going to fatigue, they're going to get tired, they're not going to be able to finish tasks in school activities",Dysgraphia,Writing Fatigue
+"child They're going to fatigue, they're going to get tired, they're not going to be able to finish tasks",Dysgraphia,Writing Fatigue
+"Individuals with dysgraphia often complain that they just don't know what to write, you don't know where to start the writing process",Dysgraphia,Spelling Difficulty
+"Individuals with dysgraphia often complain that they just don't know what to write, you don't know where to start the writing process in school activities",Dysgraphia,Spelling Difficulty
+"child Individuals with dysgraphia often complain that they just don't know what to write, you don't know where to start the writing process",Dysgraphia,Spelling Difficulty
+Difficulty organizing themselves to keep their letters and numbers in an organized formatting,Dysgraphia,Organizing Written Thoughts
+Difficulty organizing themselves to keep their letters and numbers in an organized formatting in school activities,Dysgraphia,Organizing Written Thoughts
+child Difficulty organizing themselves to keep their letters and numbers in an organized formatting,Dysgraphia,Organizing Written Thoughts
+"Individuals with dysgraphia will often have difficulties with their grip, they'll often have difficulties holding on to a pencil",Dysgraphia,Fine Motor Skill Difficulty
+"Individuals with dysgraphia will often have difficulties with their grip, they'll often have difficulties holding on to a pencil in school activities",Dysgraphia,Fine Motor Skill Difficulty
+"child Individuals with dysgraphia will often have difficulties with their grip, they'll often have difficulties holding on to a pencil",Dysgraphia,Fine Motor Skill Difficulty
+"They'll grab it in the wrong place, it will be uncomfortable on the page",Dysgraphia,Difficulty Holding Writing Tools
+"They'll grab it in the wrong place, it will be uncomfortable on the page in school activities",Dysgraphia,Difficulty Holding Writing Tools
+"child They'll grab it in the wrong place, it will be uncomfortable on the page",Dysgraphia,Difficulty Holding Writing Tools
+Try to minimize the amount of copying that they have to do at any given time because of the fatigue,Dysgraphia,Difficulty Copying Text
+Try to minimize the amount of copying that they have to do at any given time because of the fatigue in school activities,Dysgraphia,Difficulty Copying Text
+child Try to minimize the amount of copying that they have to do at any given time because of the fatigue,Dysgraphia,Difficulty Copying Text
+"Some of the visuals with dysgraphia because their writing is so disorganized and they have so many inaccuracies, they can't even read back what they've written",Dysgraphia,Illegible Handwriting
+"Some of the visuals with dysgraphia because their writing is so disorganized and they have so many inaccuracies, they can't even read back what they've written in school activities",Dysgraphia,Illegible Handwriting
+"child Some of the visuals with dysgraphia because their writing is so disorganized and they have so many inaccuracies, they can't even read back what they've written",Dysgraphia,Illegible Handwriting
+"He fell over all the time, he was very poor balanced.",Dyspraxia,Poor Balance
+"He fell over all the time, he was very poor balanced. in school activities",Dyspraxia,Poor Balance
+"child He fell over all the time, he was very poor balanced.",Dyspraxia,Poor Balance
+"He would fall out of high chairs. He would fall off a seat, trip up over nothing.",Dyspraxia,Poor Balance
+"He would fall out of high chairs. He would fall off a seat, trip up over nothing. in school activities",Dyspraxia,Poor Balance
+"child He would fall out of high chairs. He would fall off a seat, trip up over nothing.",Dyspraxia,Poor Balance
+So he knows what he wants to achieve but his ability to show you that he's achieved it is difficult.,Dyspraxia,Difficulty Planning Movements
+So he knows what he wants to achieve but his ability to show you that he's achieved it is difficult. in school activities,Dyspraxia,Difficulty Planning Movements
+child So he knows what he wants to achieve but his ability to show you that he's achieved it is difficult.,Dyspraxia,Difficulty Planning Movements
+So he has an intelligent up here and his physical ability may be down here and this gap is what I call this frustration gap.,Dyspraxia,Difficulty Planning Movements
+So he has an intelligent up here and his physical ability may be down here and this gap is what I call this frustration gap. in school activities,Dyspraxia,Difficulty Planning Movements
+child So he has an intelligent up here and his physical ability may be down here and this gap is what I call this frustration gap.,Dyspraxia,Difficulty Planning Movements
+"All the other children were holding pens, they were scribbling already, they were talking, James wasn't talking.",Dyspraxia,Fine Motor Skill Difficulty
+"All the other children were holding pens, they were scribbling already, they were talking, James wasn't talking. in school activities",Dyspraxia,Fine Motor Skill Difficulty
+"child All the other children were holding pens, they were scribbling already, they were talking, James wasn't talking.",Dyspraxia,Fine Motor Skill Difficulty
+We also have pencil grips that he can choose different types of pencil grips or thickness of pens.,Dyspraxia,Difficulty Using Tools or Objects
+We also have pencil grips that he can choose different types of pencil grips or thickness of pens. in school activities,Dyspraxia,Difficulty Using Tools or Objects
+child We also have pencil grips that he can choose different types of pencil grips or thickness of pens.,Dyspraxia,Difficulty Using Tools or Objects
+He's always basically in a state of flight because he's stressed about everything and everything's very difficult so it's challenging.,Dyspraxia,Slow Physical Response
+He's always basically in a state of flight because he's stressed about everything and everything's very difficult so it's challenging. in school activities,Dyspraxia,Slow Physical Response
+child He's always basically in a state of flight because he's stressed about everything and everything's very difficult so it's challenging.,Dyspraxia,Slow Physical Response
+The way we work life with James is that we try to programme him so that he has his own inbuilt routines.,Dyspraxia,Difficulty Learning New Motor Skills
+The way we work life with James is that we try to programme him so that he has his own inbuilt routines. in school activities,Dyspraxia,Difficulty Learning New Motor Skills
+child The way we work life with James is that we try to programme him so that he has his own inbuilt routines.,Dyspraxia,Difficulty Learning New Motor Skills
+He would trip up over nothing.,Dyspraxia,Spatial Awareness Problems
+He would trip up over nothing. in school activities,Dyspraxia,Spatial Awareness Problems
+child He would trip up over nothing.,Dyspraxia,Spatial Awareness Problems
+The bouncing the act of bouncing is giving him a lot of feedback of where his body is from gravity,Dyspraxia,Difficulty with Hand-Eye Coordination
+The bouncing the act of bouncing is giving him a lot of feedback of where his body is from gravity in school activities,Dyspraxia,Difficulty with Hand-Eye Coordination
+child The bouncing the act of bouncing is giving him a lot of feedback of where his body is from gravity,Dyspraxia,Difficulty with Hand-Eye Coordination
+My dyspraxia brain likes to trick my Pierce brain and having lots of breaks.,Dyspraxia,Difficulty Planning Movements
+My dyspraxia brain likes to trick my Pierce brain and having lots of breaks. in school activities,Dyspraxia,Difficulty Planning Movements
+child My dyspraxia brain likes to trick my Pierce brain and having lots of breaks.,Dyspraxia,Difficulty Planning Movements
+My dyspraxia brain likes to cause problems.,Dyspraxia,Clumsiness
+My dyspraxia brain likes to cause problems. in school activities,Dyspraxia,Clumsiness
+child My dyspraxia brain likes to cause problems.,Dyspraxia,Clumsiness
+Writing is tiring and hard for me. It hurts my fingers.,Dyspraxia,Fine Motor Skill Difficulty
+Writing is tiring and hard for me. It hurts my fingers. in school activities,Dyspraxia,Fine Motor Skill Difficulty
+child Writing is tiring and hard for me. It hurts my fingers.,Dyspraxia,Fine Motor Skill Difficulty
+"When my Pierce brain is trying to understand them, my dyspraxia brain throws a giant bowl in ball at them.",Dyspraxia,Difficulty with Hand-Eye Coordination
+"When my Pierce brain is trying to understand them, my dyspraxia brain throws a giant bowl in ball at them. in school activities",Dyspraxia,Difficulty with Hand-Eye Coordination
+"child When my Pierce brain is trying to understand them, my dyspraxia brain throws a giant bowl in ball at them.",Dyspraxia,Difficulty with Hand-Eye Coordination
+"When I'm playing with you, I may forget the rules.",Dyspraxia,Difficulty Using Tools or Objects
+"When I'm playing with you, I may forget the rules. in school activities",Dyspraxia,Difficulty Using Tools or Objects
+"child When I'm playing with you, I may forget the rules.",Dyspraxia,Difficulty Using Tools or Objects
+It seems like I'm not paying attention.,Dyspraxia,Slow Physical Response
+It seems like I'm not paying attention. in school activities,Dyspraxia,Slow Physical Response
+child It seems like I'm not paying attention.,Dyspraxia,Slow Physical Response
+"Unfortunately, my dyspraxia brain likes to work out every day, lifting weights,",Dyspraxia,Poor Posture Control
+"Unfortunately, my dyspraxia brain likes to work out every day, lifting weights, in school activities",Dyspraxia,Poor Posture Control
+"child Unfortunately, my dyspraxia brain likes to work out every day, lifting weights,",Dyspraxia,Poor Posture Control
+Understanding new instructions right away can be very hard.,Dyspraxia,Difficulty Learning New Motor Skills
+Understanding new instructions right away can be very hard. in school activities,Dyspraxia,Difficulty Learning New Motor Skills
+child Understanding new instructions right away can be very hard.,Dyspraxia,Difficulty Learning New Motor Skills
+That means I don't always remember long lists of things.,Dyspraxia,Difficulty with Daily Activities
+That means I don't always remember long lists of things. in school activities,Dyspraxia,Difficulty with Daily Activities
+child That means I don't always remember long lists of things.,Dyspraxia,Difficulty with Daily Activities
+Numbers and orders are confusing.,Dyspraxia,Spatial Awareness Problems
+Numbers and orders are confusing. in school activities,Dyspraxia,Spatial Awareness Problems
+child Numbers and orders are confusing.,Dyspraxia,Spatial Awareness Problems
+"When I ask for help, I'm not trying to bother you.",Dyspraxia,Difficulty with Daily Activities
+"When I ask for help, I'm not trying to bother you. in school activities",Dyspraxia,Difficulty with Daily Activities
+"child When I ask for help, I'm not trying to bother you.",Dyspraxia,Difficulty with Daily Activities
+Difficulty in throwing and catching a ball,Dyspraxia,Motor Coordination Difficulty
+Difficulty in throwing and catching a ball in school activities,Dyspraxia,Motor Coordination Difficulty
+child Difficulty in throwing and catching a ball,Dyspraxia,Motor Coordination Difficulty
+People around the speaker called them clumsy,Dyspraxia,Clumsiness
+People around the speaker called them clumsy in school activities,Dyspraxia,Clumsiness
+child People around the speaker called them clumsy,Dyspraxia,Clumsiness
+Difficulty cutting with scissors in a straight line,Dyspraxia,Fine Motor Skill Difficulty
+Difficulty cutting with scissors in a straight line in school activities,Dyspraxia,Fine Motor Skill Difficulty
+child Difficulty cutting with scissors in a straight line,Dyspraxia,Fine Motor Skill Difficulty
+Illegible handwriting,Dyspraxia,Fine Motor Skill Difficulty
+Illegible handwriting in school activities,Dyspraxia,Fine Motor Skill Difficulty
+child Illegible handwriting,Dyspraxia,Fine Motor Skill Difficulty
+Difficulty shaving lap time in go-karting,Dyspraxia,Difficulty Planning Movements
+Difficulty shaving lap time in go-karting in school activities,Dyspraxia,Difficulty Planning Movements
+child Difficulty shaving lap time in go-karting,Dyspraxia,Difficulty Planning Movements
+Missing shots in tennis because not looking at the ball,Dyspraxia,Difficulty with Hand-Eye Coordination
+Missing shots in tennis because not looking at the ball in school activities,Dyspraxia,Difficulty with Hand-Eye Coordination
+child Missing shots in tennis because not looking at the ball,Dyspraxia,Difficulty with Hand-Eye Coordination
+Difficulty with scissors,Dyspraxia,Difficulty Using Tools or Objects
+Difficulty with scissors in school activities,Dyspraxia,Difficulty Using Tools or Objects
+child Difficulty with scissors,Dyspraxia,Difficulty Using Tools or Objects
+Difficulty with balance and coordination,Dyspraxia,Slow Physical Response
+Difficulty with balance and coordination in school activities,Dyspraxia,Slow Physical Response
+child Difficulty with balance and coordination,Dyspraxia,Slow Physical Response
+Difficulty with posture,Dyspraxia,Poor Posture Control
+Difficulty with posture in school activities,Dyspraxia,Poor Posture Control
+child Difficulty with posture,Dyspraxia,Poor Posture Control
+Difficulty learning new sports,Dyspraxia,Difficulty Learning New Motor Skills
+Difficulty learning new sports in school activities,Dyspraxia,Difficulty Learning New Motor Skills
+child Difficulty learning new sports,Dyspraxia,Difficulty Learning New Motor Skills
+Difficulty with everyday tasks,Dyspraxia,Difficulty with Daily Activities
+Difficulty with everyday tasks in school activities,Dyspraxia,Difficulty with Daily Activities
+child Difficulty with everyday tasks,Dyspraxia,Difficulty with Daily Activities
+Difficulty with judging distances and spatial awareness,Dyspraxia,Spatial Awareness Problems
+Difficulty with judging distances and spatial awareness in school activities,Dyspraxia,Spatial Awareness Problems
+child Difficulty with judging distances and spatial awareness,Dyspraxia,Spatial Awareness Problems
+"difficulty with speech, movement or coordination",Dyspraxia,Motor Coordination Difficulty
+"difficulty with speech, movement or coordination in school activities",Dyspraxia,Motor Coordination Difficulty
+"child difficulty with speech, movement or coordination",Dyspraxia,Motor Coordination Difficulty
+"messy handwriting, which is a result of poor fine motor coordination",Dyspraxia,Fine Motor Skill Difficulty
+"messy handwriting, which is a result of poor fine motor coordination in school activities",Dyspraxia,Fine Motor Skill Difficulty
+"child messy handwriting, which is a result of poor fine motor coordination",Dyspraxia,Fine Motor Skill Difficulty
+difficulty coordinating the parts of the mouth that make the sound,Dyspraxia,Difficulty Planning Movements
+difficulty coordinating the parts of the mouth that make the sound in school activities,Dyspraxia,Difficulty Planning Movements
+child difficulty coordinating the parts of the mouth that make the sound,Dyspraxia,Difficulty Planning Movements
+"difficulty with developing literacy skills, such as reading and writing",Dyspraxia,Clumsiness
+"difficulty with developing literacy skills, such as reading and writing in school activities",Dyspraxia,Clumsiness
+"child difficulty with developing literacy skills, such as reading and writing",Dyspraxia,Clumsiness
+difficulty in making coordinating and producing clear speech,Dyspraxia,Difficulty with Hand-Eye Coordination
+difficulty in making coordinating and producing clear speech in school activities,Dyspraxia,Difficulty with Hand-Eye Coordination
+child difficulty in making coordinating and producing clear speech,Dyspraxia,Difficulty with Hand-Eye Coordination
+"difficulty with completing tests, exams and an academic tasks in higher education",Dyspraxia,Difficulty Using Tools or Objects
+"difficulty with completing tests, exams and an academic tasks in higher education in school activities",Dyspraxia,Difficulty Using Tools or Objects
+"child difficulty with completing tests, exams and an academic tasks in higher education",Dyspraxia,Difficulty Using Tools or Objects
+"no specific description, but implied by difficulty with movement",Dyspraxia,Slow Physical Response
+"no specific description, but implied by difficulty with movement in school activities",Dyspraxia,Slow Physical Response
+"child no specific description, but implied by difficulty with movement",Dyspraxia,Slow Physical Response
+"Makes little or inconsistent eye contact, does not respond or is slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, unusual tone of voice, facial expressions or movements and gestures that don't match what they're actually saying or what's being said.",Autism Spectrum Disorder,Social Communication Difficulty
+"Makes little or inconsistent eye contact, does not respond or is slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, unusual tone of voice, facial expressions or movements and gestures that don't match what they're actually saying or what's being said. in school activities",Autism Spectrum Disorder,Social Communication Difficulty
+"child Makes little or inconsistent eye contact, does not respond or is slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, unusual tone of voice, facial expressions or movements and gestures that don't match what they're actually saying or what's being said.",Autism Spectrum Disorder,Social Communication Difficulty
+Makes little or inconsistent eye contact,Autism Spectrum Disorder,Limited Eye Contact
+Makes little or inconsistent eye contact in school activities,Autism Spectrum Disorder,Limited Eye Contact
+child Makes little or inconsistent eye contact,Autism Spectrum Disorder,Limited Eye Contact
+"May not be able to sort of predict or understand other people's actions, may not be able to understand another person's point of view",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"May not be able to sort of predict or understand other people's actions, may not be able to understand another person's point of view in school activities",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"child May not be able to sort of predict or understand other people's actions, may not be able to understand another person's point of view",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"May not respond or be slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, may display facial expressions or movements and gestures that don't match what they're actually saying or what's being said",Autism Spectrum Disorder,Difficulty with Social Interaction
+"May not respond or be slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, may display facial expressions or movements and gestures that don't match what they're actually saying or what's being said in school activities",Autism Spectrum Disorder,Difficulty with Social Interaction
+"child May not respond or be slow to respond to one's name, or to other verbal bids for attention, difficulties with back and forth conversation, may display facial expressions or movements and gestures that don't match what they're actually saying or what's being said",Autism Spectrum Disorder,Difficulty with Social Interaction
+Not mentioned,Autism Spectrum Disorder,Delayed Speech Development
+Not mentioned in school activities,Autism Spectrum Disorder,Delayed Speech Development
+child Not mentioned,Autism Spectrum Disorder,Delayed Speech Development
+"Repeating certain behaviors or having unusual behavior such as repeating words or phrases, having a lasting intense interest in specific topics such as numbers or other specific details",Autism Spectrum Disorder,Repetitive Behaviors
+"Repeating certain behaviors or having unusual behavior such as repeating words or phrases, having a lasting intense interest in specific topics such as numbers or other specific details in school activities",Autism Spectrum Disorder,Repetitive Behaviors
+"child Repeating certain behaviors or having unusual behavior such as repeating words or phrases, having a lasting intense interest in specific topics such as numbers or other specific details",Autism Spectrum Disorder,Repetitive Behaviors
+May become upset by a change in their schedule,Autism Spectrum Disorder,Preference for Routine
+May become upset by a change in their schedule in school activities,Autism Spectrum Disorder,Preference for Routine
+child May become upset by a change in their schedule,Autism Spectrum Disorder,Preference for Routine
+May be more sensitive or less sensitive than other people to sensory inputs such as light and sound,Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+May be more sensitive or less sensitive than other people to sensory inputs such as light and sound in school activities,Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+child May be more sensitive or less sensitive than other people to sensory inputs such as light and sound,Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+"Having a lasting intense interest in specific topics such as numbers or other specific details, overly focused interests such as with moving objects or different things",Autism Spectrum Disorder,Restricted Interests
+"Having a lasting intense interest in specific topics such as numbers or other specific details, overly focused interests such as with moving objects or different things in school activities",Autism Spectrum Disorder,Restricted Interests
+"child Having a lasting intense interest in specific topics such as numbers or other specific details, overly focused interests such as with moving objects or different things",Autism Spectrum Disorder,Restricted Interests
+"May have difficulties adjusting behaviors to social situations, difficulties sharing an imaginative play",Autism Spectrum Disorder,Difficulty with Imaginative Play
+"May have difficulties adjusting behaviors to social situations, difficulties sharing an imaginative play in school activities",Autism Spectrum Disorder,Difficulty with Imaginative Play
+"child May have difficulties adjusting behaviors to social situations, difficulties sharing an imaginative play",Autism Spectrum Disorder,Difficulty with Imaginative Play
+"Having poor eye contact and a lack of facial expression, failing to or being slow to respond to someone, calling their names, resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions, having an unusual tone of voice that may sound sing-song or robot-like, difficulty expressing emotions or feelings and may be unaware of other's feelings",Autism Spectrum Disorder,Social Communication Difficulty
+"Having poor eye contact and a lack of facial expression, failing to or being slow to respond to someone, calling their names, resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions, having an unusual tone of voice that may sound sing-song or robot-like, difficulty expressing emotions or feelings and may be unaware of other's feelings in school activities",Autism Spectrum Disorder,Social Communication Difficulty
+"child Having poor eye contact and a lack of facial expression, failing to or being slow to respond to someone, calling their names, resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions, having an unusual tone of voice that may sound sing-song or robot-like, difficulty expressing emotions or feelings and may be unaware of other's feelings",Autism Spectrum Disorder,Social Communication Difficulty
+Having poor eye contact,Autism Spectrum Disorder,Limited Eye Contact
+Having poor eye contact in school activities,Autism Spectrum Disorder,Limited Eye Contact
+child Having poor eye contact,Autism Spectrum Disorder,Limited Eye Contact
+Difficulty expressing emotions or feelings and may be unaware of other's feelings,Autism Spectrum Disorder,Difficulty Understanding Emotions
+Difficulty expressing emotions or feelings and may be unaware of other's feelings in school activities,Autism Spectrum Disorder,Difficulty Understanding Emotions
+child Difficulty expressing emotions or feelings and may be unaware of other's feelings,Autism Spectrum Disorder,Difficulty Understanding Emotions
+"Resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, failing to or being slow to respond to someone, calling their names, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions",Autism Spectrum Disorder,Difficulty with Social Interaction
+"Resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, failing to or being slow to respond to someone, calling their names, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions in school activities",Autism Spectrum Disorder,Difficulty with Social Interaction
+"child Resist, cuddling, and holding and seems to prefer playing alone, retreating into his or her own world, failing to or being slow to respond to someone, calling their names, having difficulty with verbal communication, including problems using and understanding language, having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions",Autism Spectrum Disorder,Difficulty with Social Interaction
+"Having difficulty with verbal communication, including problems using and understanding language",Autism Spectrum Disorder,Delayed Speech Development
+"Having difficulty with verbal communication, including problems using and understanding language in school activities",Autism Spectrum Disorder,Delayed Speech Development
+"child Having difficulty with verbal communication, including problems using and understanding language",Autism Spectrum Disorder,Delayed Speech Development
+Having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions,Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+Having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions in school activities,Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+child Having difficulty with non-verbal communication such as interpreting other people's gestures and facial expressions,Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+"Performs repetitive movements such as rocking, spinning, or hand-flapping, performs activities that can cause self-harm such as head banging",Autism Spectrum Disorder,Repetitive Behaviors
+"Performs repetitive movements such as rocking, spinning, or hand-flapping, performs activities that can cause self-harm such as head banging in school activities",Autism Spectrum Disorder,Repetitive Behaviors
+"child Performs repetitive movements such as rocking, spinning, or hand-flapping, performs activities that can cause self-harm such as head banging",Autism Spectrum Disorder,Repetitive Behaviors
+Develops specific routine or rituals and becomes disturbed at the slightest change,Autism Spectrum Disorder,Preference for Routine
+Develops specific routine or rituals and becomes disturbed at the slightest change in school activities,Autism Spectrum Disorder,Preference for Routine
+child Develops specific routine or rituals and becomes disturbed at the slightest change,Autism Spectrum Disorder,Preference for Routine
+"Being more or less sensitive than others to sensory input, such as light, noise",Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+"Being more or less sensitive than others to sensory input, such as light, noise in school activities",Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+"child Being more or less sensitive than others to sensory input, such as light, noise",Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+Becomes disturbed at the slightest change,Autism Spectrum Disorder,Difficulty with Changes in Routine
+Becomes disturbed at the slightest change in school activities,Autism Spectrum Disorder,Difficulty with Changes in Routine
+child Becomes disturbed at the slightest change,Autism Spectrum Disorder,Difficulty with Changes in Routine
+Having an over-interest or fixating on an object or an activity,Autism Spectrum Disorder,Restricted Interests
+Having an over-interest or fixating on an object or an activity in school activities,Autism Spectrum Disorder,Restricted Interests
+child Having an over-interest or fixating on an object or an activity,Autism Spectrum Disorder,Restricted Interests
+"Seems to prefer playing alone, retreating into his or her own world",Autism Spectrum Disorder,Difficulty with Imaginative Play
+"Seems to prefer playing alone, retreating into his or her own world in school activities",Autism Spectrum Disorder,Difficulty with Imaginative Play
+"child Seems to prefer playing alone, retreating into his or her own world",Autism Spectrum Disorder,Difficulty with Imaginative Play
+"Delayed nodding or shaking of the head, lack of vocalisation or babbling, delayed language, non-verbal communication, early language development with adult-like speech, fewer facial expressions, not pointing at objects of interest, instead touching or guiding the care givers' hand to it.",Autism Spectrum Disorder,Social Communication Difficulty
+"Delayed nodding or shaking of the head, lack of vocalisation or babbling, delayed language, non-verbal communication, early language development with adult-like speech, fewer facial expressions, not pointing at objects of interest, instead touching or guiding the care givers' hand to it. in school activities",Autism Spectrum Disorder,Social Communication Difficulty
+"child Delayed nodding or shaking of the head, lack of vocalisation or babbling, delayed language, non-verbal communication, early language development with adult-like speech, fewer facial expressions, not pointing at objects of interest, instead touching or guiding the care givers' hand to it.",Autism Spectrum Disorder,Social Communication Difficulty
+"Not playing games like peekaboo, not playing with other children",Autism Spectrum Disorder,Limited Eye Contact
+"Not playing games like peekaboo, not playing with other children in school activities",Autism Spectrum Disorder,Limited Eye Contact
+"child Not playing games like peekaboo, not playing with other children",Autism Spectrum Disorder,Limited Eye Contact
+"Frustration making their feelings known, often with emotional outbursts",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"Frustration making their feelings known, often with emotional outbursts in school activities",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"child Frustration making their feelings known, often with emotional outbursts",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"Difficulty forming friendships, initiating or sustaining social relationships",Autism Spectrum Disorder,Difficulty with Social Interaction
+"Difficulty forming friendships, initiating or sustaining social relationships in school activities",Autism Spectrum Disorder,Difficulty with Social Interaction
+"child Difficulty forming friendships, initiating or sustaining social relationships",Autism Spectrum Disorder,Difficulty with Social Interaction
+"Delayed language, lack of vocalisation or babbling",Autism Spectrum Disorder,Delayed Speech Development
+"Delayed language, lack of vocalisation or babbling in school activities",Autism Spectrum Disorder,Delayed Speech Development
+"child Delayed language, lack of vocalisation or babbling",Autism Spectrum Disorder,Delayed Speech Development
+"Not pointing at objects of interest, instead touching or guiding the care givers' hand to it",Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+"Not pointing at objects of interest, instead touching or guiding the care givers' hand to it in school activities",Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+"child Not pointing at objects of interest, instead touching or guiding the care givers' hand to it",Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+"Flapping, repetitive movements, becoming distressed beyond expected with a change in environment, extreme under or overreaction to sensory inputs",Autism Spectrum Disorder,Repetitive Behaviors
+"Flapping, repetitive movements, becoming distressed beyond expected with a change in environment, extreme under or overreaction to sensory inputs in school activities",Autism Spectrum Disorder,Repetitive Behaviors
+"child Flapping, repetitive movements, becoming distressed beyond expected with a change in environment, extreme under or overreaction to sensory inputs",Autism Spectrum Disorder,Repetitive Behaviors
+"Inflexible adherence to routines, insistence on sameness",Autism Spectrum Disorder,Preference for Routine
+"Inflexible adherence to routines, insistence on sameness in school activities",Autism Spectrum Disorder,Preference for Routine
+"child Inflexible adherence to routines, insistence on sameness",Autism Spectrum Disorder,Preference for Routine
+Extreme under or overreaction to sensory inputs,Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+Extreme under or overreaction to sensory inputs in school activities,Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+child Extreme under or overreaction to sensory inputs,Autism Spectrum Disorder,Sensitivity to Sensory Stimuli
+Becoming distressed beyond expected with a change in environment,Autism Spectrum Disorder,Difficulty with Changes in Routine
+Becoming distressed beyond expected with a change in environment in school activities,Autism Spectrum Disorder,Difficulty with Changes in Routine
+child Becoming distressed beyond expected with a change in environment,Autism Spectrum Disorder,Difficulty with Changes in Routine
+"Restricted, fixated interests with abnormal intensity of focus",Autism Spectrum Disorder,Restricted Interests
+"Restricted, fixated interests with abnormal intensity of focus in school activities",Autism Spectrum Disorder,Restricted Interests
+"child Restricted, fixated interests with abnormal intensity of focus",Autism Spectrum Disorder,Restricted Interests
+"Mimic eye contact, tone of voice, facial expressions, and other conversational norms to fit in, but struggle with maintaining long-term friendships and conflicts.",Autism Spectrum Disorder,Social Communication Difficulty
+"Mimic eye contact, tone of voice, facial expressions, and other conversational norms to fit in, but struggle with maintaining long-term friendships and conflicts. in school activities",Autism Spectrum Disorder,Social Communication Difficulty
+"child Mimic eye contact, tone of voice, facial expressions, and other conversational norms to fit in, but struggle with maintaining long-term friendships and conflicts.",Autism Spectrum Disorder,Social Communication Difficulty
+"Internalize difficult emotions by turning inwards to an unhealthy degree, reinterpreting situations to blame oneself, and punishing oneself with self-harm.",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"Internalize difficult emotions by turning inwards to an unhealthy degree, reinterpreting situations to blame oneself, and punishing oneself with self-harm. in school activities",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"child Internalize difficult emotions by turning inwards to an unhealthy degree, reinterpreting situations to blame oneself, and punishing oneself with self-harm.",Autism Spectrum Disorder,Difficulty Understanding Emotions
+"Struggle to maintain long-term friendships, feel like imposters, and are often targeted by others for their differences.",Autism Spectrum Disorder,Difficulty with Social Interaction
+"Struggle to maintain long-term friendships, feel like imposters, and are often targeted by others for their differences. in school activities",Autism Spectrum Disorder,Difficulty with Social Interaction
+"child Struggle to maintain long-term friendships, feel like imposters, and are often targeted by others for their differences.",Autism Spectrum Disorder,Difficulty with Social Interaction
+"Mimic personalities of others to fit in, but struggle to adjust behavior to match different situations.",Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+"Mimic personalities of others to fit in, but struggle to adjust behavior to match different situations. in school activities",Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+"child Mimic personalities of others to fit in, but struggle to adjust behavior to match different situations.",Autism Spectrum Disorder,Difficulty Understanding Nonverbal Cues
+None mentioned,Autism Spectrum Disorder,Delayed Speech Development
+None mentioned in school activities,Autism Spectrum Disorder,Delayed Speech Development
+child None mentioned,Autism Spectrum Disorder,Delayed Speech Development
+"Hyper-focus on special interests, such as animals, dolls, celebrities, literature, and fictional characters, and engage in intense and detailed exploration of these interests.",Autism Spectrum Disorder,Repetitive Behaviors
+"Hyper-focus on special interests, such as animals, dolls, celebrities, literature, and fictional characters, and engage in intense and detailed exploration of these interests. in school activities",Autism Spectrum Disorder,Repetitive Behaviors
+"child Hyper-focus on special interests, such as animals, dolls, celebrities, literature, and fictional characters, and engage in intense and detailed exploration of these interests.",Autism Spectrum Disorder,Repetitive Behaviors
+"Have very intense interests in mainstream topics, such as animals, dolls, celebrities, literature, and fictional characters.",Autism Spectrum Disorder,Restricted Interests
+"Have very intense interests in mainstream topics, such as animals, dolls, celebrities, literature, and fictional characters. in school activities",Autism Spectrum Disorder,Restricted Interests
+"child Have very intense interests in mainstream topics, such as animals, dolls, celebrities, literature, and fictional characters.",Autism Spectrum Disorder,Restricted Interests
+"Mimic eye contact to fit in, but struggle with maintaining long-term friendships and conflicts.",Autism Spectrum Disorder,Limited Eye Contact
+"Mimic eye contact to fit in, but struggle with maintaining long-term friendships and conflicts. in school activities",Autism Spectrum Disorder,Limited Eye Contact
+"child Mimic eye contact to fit in, but struggle with maintaining long-term friendships and conflicts.",Autism Spectrum Disorder,Limited Eye Contact

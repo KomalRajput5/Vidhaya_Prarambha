@@ -1,0 +1,245 @@
+{
+    "condition": "ADHD",
+    "symptoms": [
+        {
+            "category": "Hyperactivity",
+            "description": "running around a classroom"
+        },
+        {
+            "category": "Inattention",
+            "description": "often daydreaming or is easily distracted"
+        },
+        {
+            "category": "Inattention",
+            "description": "is bored quickly"
+        },
+        {
+            "category": "Inattention",
+            "description": "does not pay close attention or is careless"
+        },
+        {
+            "category": "Inattention",
+            "description": "forgets routine chores"
+        },
+        {
+            "category": "Inattention",
+            "description": "avoids tasks that require focus"
+        },
+        {
+            "category": "Inattention",
+            "description": "trouble committing to an activity for an extended period of time"
+        },
+        {
+            "category": "Inattention",
+            "description": "not being attention when spoken to"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "difficulty controlling their focus"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "Hyper focused on something"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "Interrupting conversations"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "Engaging in risky behaviors"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "Spending large amounts of money"
+        },
+        {
+            "category": "Inattention",
+            "description": "Short attention span"
+        },
+        {
+            "category": "Inattention",
+            "description": "Leaving things unfinished"
+        },
+        {
+            "category": "Inattention",
+            "description": "Inability to get organized"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Poor impulse control"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Acting without any foresight"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Maxing out your card on something you know you don't need"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Running a red light"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "Inability to focus on a task, finding it hard to pay attention to others or overlooking details"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "Hyperfocus, becoming so engrossed in a task that they forget about everything else going on around them"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "Rushing through tasks"
+        },
+        {
+            "category": "Inattention",
+            "description": "Inability to focus on a task"
+        },
+        {
+            "category": "Inattention",
+            "description": "Finding it hard to pay attention to others or overlooking details"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Speaking out of turn"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Getting into socially inappropriate situations"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Interrupting others during conversations"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "Acting without much or any consideration of the possible consequences"
+        },
+        {
+            "category": "Organization",
+            "description": "Trouble establishing order in life"
+        },
+        {
+            "category": "Organization",
+            "description": "Difficulty keeping everything in the right place"
+        },
+        {
+            "category": "Organization",
+            "description": "Trouble keeping track of tasks"
+        },
+        {
+            "category": "Organization",
+            "description": "Trouble prioritizing tasks in a logical manner"
+        },
+        {
+            "category": "Mood",
+            "description": "Mood swings or irritability"
+        },
+        {
+            "category": "Motivation",
+            "description": "Lack of motivation to go about tasks"
+        },
+        {
+            "category": "Motivation",
+            "description": "Feeling unmotivated to finish tasks"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "fidgeting, unable to sit, leaving their seat, running and climbing excessively or inappropriately, talking incessantly, interrupting constantly"
+        },
+        {
+            "category": "Inattention",
+            "description": "losing things, difficulty following instructions, making careless mistakes, not listening even when spoken to, short attention span"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "disruptive behavior at school and at home, causing problems in relationships with adults and other children"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "bouncing off the walls energy"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "fidget constantly in meetings"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "making impulsive decisions like quitting a job without a backup plan"
+        },
+        {
+            "category": "Hyperactivity",
+            "description": "engaging in risky behaviors like speeding"
+        },
+        {
+            "category": "Inattention",
+            "description": "difficulty focusing, especially on boring tasks"
+        },
+        {
+            "category": "Inattention",
+            "description": "disorganization"
+        },
+        {
+            "category": "Inattention",
+            "description": "constantly losing things"
+        },
+        {
+            "category": "Inattention",
+            "description": "struggling with time management"
+        },
+        {
+            "category": "Inattention",
+            "description": "feeling overwhelmed by daily tasks"
+        },
+        {
+            "category": "Inattention",
+            "description": "procrastination"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "blurting out answers"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "making rash decisions"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "difficulty following rules"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "disruptive behavior, getting into trouble"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "constantly misplace important items"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "leading to chronic lateness"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "feeling overwhelmed by daily responsibilities"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "having a history of underachievement"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "frequent job changes"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "emotional sensitivity, intense emotions"
+        },
+        {
+            "category": "Impulsivity",
+            "description": "difficulty regulating modes"
+        }
+    ]
+}
